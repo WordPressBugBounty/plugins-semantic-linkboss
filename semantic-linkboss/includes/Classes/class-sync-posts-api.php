@@ -171,8 +171,9 @@ class Sync_Posts_Api extends Sync_Posts {
 				'hide_empty' => false,
 			) );
 
+			// product_cat doesn't exist without WooCommerce: skip it, still send the regular categories
 			if ( is_wp_error( $categories ) ) {
-				return; // Exit if there's an error
+				continue;
 			}
 
 			foreach ( $categories as $category ) {
@@ -372,9 +373,13 @@ class Sync_Posts_Api extends Sync_Posts {
 
 		// Get category count based on WooCommerce toggle setting
 		if ( $woo_enabled ) {
-			// Query to count both regular categories and WooCommerce product categories
+			/**
+			 * Count only the archives ready_wp_category_contents_for_sync() sends (those with a
+			 * description). /sync/fin compares received with announced; announcing more stops the
+			 * app from removing posts the site no longer has after a force sync.
+			 */
 			$category_posts_query = $wpdb->prepare(
-				"SELECT term_id FROM {$wpdb->terms} WHERE term_id IN (SELECT term_id FROM {$wpdb->term_taxonomy} WHERE taxonomy = %s OR taxonomy = %s)",
+				"SELECT term_id FROM {$wpdb->term_taxonomy} WHERE ( taxonomy = %s OR taxonomy = %s ) AND description <> ''",
 				'category',
 				'product_cat'
 			);
@@ -390,6 +395,25 @@ class Sync_Posts_Api extends Sync_Posts {
 
 		$status  = ( 0 === $sync_done ) ? 'complete' : 'partial';
 		$status  = ( 'yes' === $force_data ) ? 'complete' : $status;
+
+		/**
+		 * Reset & Full Sync: re-send everything as an update. A partial sync never removes
+		 * anything from the app, even though the reset left sync_done at 0.
+		 */
+		$keep_missing = isset( $params['keep_missing'] ) && 'yes' === sanitize_text_field( wp_unslash( $params['keep_missing'] ) );
+
+		/**
+		 * Saved Advanced Sync Settings reset the table too: the sync after
+		 * that stays an update unless the user chose Full resync.
+		 */
+		if ( get_option( 'linkboss_sync_update_only' ) && 'yes' !== $force_data ) {
+			$keep_missing = true;
+		}
+
+		if ( $keep_missing ) {
+			$status     = 'partial';
+			$force_data = 'no';
+		}
 		$api_url = SEMANTIC_LB_SYNC_INIT;
 
 		$access_token = Auth::get_access_token();
@@ -416,6 +440,20 @@ class Sync_Posts_Api extends Sync_Posts {
 
 		$response = wp_remote_post( $api_url, $arg );
 		$res_body = json_decode( wp_remote_retrieve_body( $response ) );
+
+		self::sync_log(
+			sprintf(
+				'init: status=%s method=%s posts=%d pages=%d category=%d force=%s -> HTTP %s %s',
+				$body['status'],
+				$sync_method,
+				$body['posts'],
+				$body['pages'],
+				$body['category'],
+				$force_data,
+				wp_remote_retrieve_response_code( $response ),
+				isset( $res_body->message ) ? $res_body->message : ''
+			)
+		);
 
 		if ( 401 === wp_remote_retrieve_response_code( $response ) ) {
 			Auth::get_tokens_by_auth_code();
@@ -509,6 +547,30 @@ class Sync_Posts_Api extends Sync_Posts {
 		$response = wp_remote_post( $api_url, $arg );
 		$res_body = json_decode( wp_remote_retrieve_body( $response ) );
 
+		// The app answers some failures ("Some posts are missing!") with HTTP 200, so log the message too
+		self::sync_log(
+			sprintf(
+				'fin -> HTTP %s %s%s',
+				wp_remote_retrieve_response_code( $response ),
+				isset( $res_body->message ) ? $res_body->message : '',
+				isset( $res_body->remain ) ? ' (remaining: ' . $res_body->remain . ')' : ''
+			)
+		);
+
+		/**
+		 * The app answers "Some posts are missing!" with HTTP 200 (+ remain): not everything
+		 * arrived, so it removed nothing. Report it instead of a successful sync.
+		 */
+		if ( 200 === wp_remote_retrieve_response_code( $response ) && isset( $res_body->remain ) ) {
+			return rest_ensure_response(
+				array(
+					'status' => 'error',
+					'title'  => esc_html__( 'Some content did not reach LinkBoss', 'semantic-linkboss' ),
+					'msg'    => esc_html__( 'Not everything arrived, so nothing was removed from LinkBoss. Please run the sync again.', 'semantic-linkboss' ),
+				)
+			);
+		}
+
 		if ( wp_remote_retrieve_response_code( $response ) !== 200 ) {
 			$msg    = isset( $res_body->message ) ? $res_body->message : '';
 			$remain = isset( $res_body->remain ) ? $res_body->remain : 0;
@@ -530,6 +592,7 @@ class Sync_Posts_Api extends Sync_Posts {
 		 * Clear force_sync option after sync completes
 		 */
 		delete_option( 'linkboss_force_sync' );
+		delete_option( 'linkboss_sync_update_only' );
 
 		/**
 		 * Remember the first completed sync (gates the data

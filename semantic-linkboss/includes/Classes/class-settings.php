@@ -321,9 +321,12 @@ class Settings {
 				}
 
 				/**
-				 * Reset Sync Batch Table after saving custom query
+				 * Reset the sync table so everything matching the new query syncs again,
+				 * but keep that sync an update: a plain Sync now must not remove content
+				 * from the app. Only Full resync (force) can do that.
 				 */
 				$this->reset_sync_batch();
+				update_option( 'linkboss_sync_update_only', 1, false );
 
 				return rest_ensure_response(
 					array(

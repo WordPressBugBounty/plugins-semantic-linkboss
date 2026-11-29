@@ -3,9 +3,9 @@ Contributors: zventures, bdkoder, anikyusuf, ahmdsabbir, prapon
 Donate link: https://linkboss.io/donate
 Tags: internal linking, SEO, automation, link building, auto link
 Requires at least: 6.0
-Tested up to: 7.1.3
+Tested up to: 7.1.5
 Requires PHP: 7.4
-Stable tag: 2.8.9
+Stable tag: 2.9.0
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -18,6 +18,10 @@ Boost SEO with AI-powered semantic internal linking. Build Silos, bulk interlink
 Build semantic links in bulk, fix orphan pages and dead ends in one click, prevent anchor text cannibalization, and give your site a well-structured architecture, all from one dashboard.
 
 **New:** 1-Click Orphan Fix, 1-Click Dead End Fix, URL Replacement (0 credits) and Keyword Linker, with automatic snapshots so you can undo any run.
+
+=== LinkBoss in 90 Seconds ===
+
+https://www.youtube.com/watch?v=1yjub_1hfNs
 
 === Semantic Internal Linking: Links by Meaning, Not Keywords ===
 
@@ -156,6 +160,21 @@ Use the **Anchor Manager**. It highlights if you have used the exact same anchor
 
 == Changelog ==
 
+= 2.9.0 - November 28, 2026 =
+* Added: New Dashboard tab — your site's link health score, orphan pages, dead ends, HTTP links, anchor cannibalization, link duplication and Google Search Console insights, right inside WordPress
+* Added: Every fix on the Dashboard opens the matching tool in the LinkBoss app, and an "Open LinkBoss app" button takes you to your site's dashboard there
+* Added: Full resync — re-sends all your content and removes from LinkBoss what is no longer on your site, while keeping your link history
+* Added: "Setup guide" button to reopen the setup wizard if you closed it before connecting
+* Improved: A fresh look across the whole plugin, matching the LinkBoss app, including dark mode
+* Improved: The setup wizard fits on smaller screens without scrolling
+* Improved: Reset & Full Sync, sync progress and errors are shown right in the Sync tab
+* Improved: Sites that are not connected yet open on the Connection tab, and the Sync tab leads with connecting
+* Improved: "Open LinkBoss App" buttons take you straight to your site in the app
+* Fixed: Category archives are counted correctly when Category Archive Sync is on, including sites without WooCommerce
+* Fixed: A sync that didn't fully reach LinkBoss is now reported instead of showing as successful
+* Fixed: Saving the post types or URLs in Advanced Sync Settings no longer starts a sync. It takes you to the Sync tab with your content ready, and Sync now sends it as an update without removing anything from LinkBoss (Full resync is still there when you want that)
+* Removed: The "Force Sync (debug)" checkbox and the "Prepare Data" button — Sync now prepares new content on its own
+
 = 2.8.9 - November 16, 2026 =
 * Added: LinkBoss can now ask your site to apply new links right away, instead of waiting for the next scheduled check
 * Improved: Large batches of link updates are applied in smaller steps, so they no longer time out on slower hosts
@@ -213,6 +232,9 @@ Use the **Anchor Manager**. It highlights if you have used the exact same anchor
 [View complete changelog](https://linkboss.io/changelog)
 
 == Upgrade Notice ==
+
+= 2.9.0 =
+Adds a Dashboard tab with your site's link health and search insights, a Full resync option and a refreshed design. Recommended for all sites.
 
 = 2.8.9 =
 New links from LinkBoss are applied faster and more reliably, and page caches are cleared so visitors see them. Recommended for all sites.

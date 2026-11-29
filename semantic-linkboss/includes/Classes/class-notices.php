@@ -164,7 +164,7 @@ class Notices {
 		if ( ! get_option( 'linkboss_api_key' ) ) {
 			$this->show_notice(
 				'error',
-				esc_html__( 'LinkBoss is not connected. Please connect your WordPress site with LinkBoss by creating a free account or logging in from the ', 'semantic-linkboss' ) . '<a href="' . admin_url( 'admin.php?page=semantic-linkboss#settings' ) . '">' . esc_html__( 'Connection Tab', 'semantic-linkboss' ) . '</a>.'
+				esc_html__( 'LinkBoss is not connected. Please connect your WordPress site with LinkBoss by creating a free account or logging in from the ', 'semantic-linkboss' ) . '<a href="' . esc_url( admin_url( 'admin.php?page=semantic-linkboss&tab=setupWizard' ) ) . '">' . esc_html__( 'setup guide', 'semantic-linkboss' ) . '</a>.'
 			);
 		} elseif ( ! Auth::get_access_token() ) {
 			$this->show_notice(

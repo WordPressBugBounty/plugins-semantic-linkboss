@@ -46,6 +46,7 @@ class Admin {
 		if ( $api_valid ) {
 			new Classes\Sync_Posts();
 			new Classes\Sync_Posts_Api();
+			new Classes\App_Dashboard();
 		}
 	}
 }

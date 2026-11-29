@@ -1,34 +1,42 @@
-# Copyright (C) 2025 semantic-linkboss
-# This file is distributed under the ISC license.
+# Copyright (C) 2026 LinkBoss - Semantic Internal Linking
+# This file is distributed under the GPL-3.0-or-later license.
 msgid ""
 msgstr ""
-"Project-Id-Version: semantic-linkboss 2.7.0\n"
-"Report-Msgid-Bugs-To: LinkBoss<hi@zventures.io> <EMAIL>\n"
+"Project-Id-Version: LinkBoss - Semantic Internal Linking 2.9.0\n"
+"Report-Msgid-Bugs-To: "
+"https://wordpress.org/support/plugins/semantic-linkboss\n"
 "MIME-Version: 1.0\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Content-Type: text/plain; charset=iso-8859-1\n"
 "Plural-Forms: nplurals=2; plural=(n!=1);\n"
-"POT-Creation-Date: 2025-02-06T02:37:39.736Z\n"
-"PO-Revision-Date: 2025-MO-DA HO:MI+ZONE\n"
-"Last-Translator: LinkBoss<hi@zventures.io> <EMAIL>\n"
-"Language-Team: LinkBoss<hi@zventures.io> <EMAIL>\n"
-"X-Generator: @wp-blocks/make-pot 1.4.0\n"
+"POT-Creation-Date: 2026-11-28T19:31:12.767Z\n"
+"PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
+"Last-Translator: ZVENTURES LLC <hi@zventures.io>\n"
+"Language-Team: ZVENTURES LLC <hi@zventures.io>\n"
+"X-Generator: @wp-blocks/make-pot 1.6.6\n"
 "Language: en\n"
-"domain: \n"
+"X-Domain: semantic-linkboss\n"
 
 #: semantic-linkboss.php
 #. Name of the plugin
-msgid "semantic_linkboss"
+msgid "LinkBoss - Semantic Internal Linking"
 msgstr ""
 
 #: semantic-linkboss.php
 #. Author URI of the plugin
+msgid "https://linkboss.io"
+msgstr ""
+
+#: semantic-linkboss.php
+#. Description of the plugin
 msgid ""
+"NLP, AI, and Machine Learning-powered semantic interlinking tool. Supports "
+"manual incoming/outgoing, SILO, and bulk auto internal links."
 msgstr ""
 
 #: semantic-linkboss.php
 #. Author of the plugin
-msgid "LinkBoss<hi@zventures.io>"
+msgid "ZVENTURES LLC"
 msgstr ""
 
 #: dci/notice.php:21
@@ -59,7 +67,7 @@ msgid "View Basic Profile Info."
 msgstr ""
 
 #: dci/notice.php:67
-msgid "Your WordPress user\\'s first & last name, and email address."
+msgid "Your WordPress user's first & last name, and email address."
 msgstr ""
 
 #: dci/notice.php:79
@@ -83,7 +91,7 @@ msgid "Learn More"
 msgstr ""
 
 #: dci/insights.php:661
-msgid "Yes, I\\'d Love To Contribute"
+msgid "Yes, I'd Love To Contribute"
 msgstr ""
 
 #: dci/insights.php:664
@@ -107,11 +115,11 @@ msgid "Allow"
 msgstr ""
 
 #: dci/insights.php:714
-msgid "I\\'ll Skip For Now"
+msgid "I'll Skip For Now"
 msgstr ""
 
 #: dci/insights.php:717
-msgid "Don\\'t Allow"
+msgid "Don't Allow"
 msgstr ""
 
 #: dci/deactivate-feedback.php:48
@@ -129,7 +137,7 @@ msgid "Switching Domain"
 msgstr ""
 
 #: dci/deactivate-feedback.php:99
-msgid "Couldn\\'t understand"
+msgid "Couldn't understand"
 msgstr ""
 
 #: dci/deactivate-feedback.php:147
@@ -157,6 +165,12 @@ msgid "Skip & Deactivate"
 msgstr ""
 
 #: dci/deactivate-feedback.php:246
+#: src/app/components/Settings.jsx:241
+#: src/app/components/includes/SyncSettings.jsx:447
+#: src/app/components/includes/SyncSettings.jsx:643
+#: src/app/components/includes/SyncPosts.jsx:282
+#: src/app/components/includes/SyncPosts.jsx:498
+#: src/app/components/includes/SyncPosts.jsx:520
 msgid "Cancel"
 msgstr ""
 
@@ -165,7 +179,9 @@ msgid "Submit & Deactivate"
 msgstr ""
 
 #: includes/class-menu.php:41
-msgid "Linkboss"
+#: src/app/Dashboard.jsx:247
+#: src/app/Dashboard.jsx:249
+msgid "LinkBoss"
 msgstr ""
 
 #: includes/class-admin-feeds.php:54
@@ -181,411 +197,1192 @@ msgstr ""
 msgid "ago"
 msgstr ""
 
-#: src/app/Dashboard.jsx:65
-msgid "Dashboard"
+#: src/app/Dashboard.jsx:58
+msgid "Something went wrong."
 msgstr ""
 
-#: src/app/Dashboard.jsx:71
-#: src/app/components/Sync.jsx:15
-msgid "Sync"
-msgstr ""
-
-#: src/app/Dashboard.jsx:77
-msgid "Settings"
-msgstr ""
-
-#: src/app/Dashboard.jsx:89
-msgid "Reviews"
-msgstr ""
-
-#: src/app/Dashboard.jsx:95
-msgid "FAQs"
-msgstr ""
-
-#: src/app/Dashboard.jsx:101
+#: src/app/Dashboard.jsx:76
+#: src/app/Dashboard.jsx:151
 msgid "Support"
 msgstr ""
 
-#: src/app/Dashboard.jsx:137
-msgid "Loading..."
+#: src/app/Dashboard.jsx:77
+msgid "Questions, problems or ideas? Get in touch with the LinkBoss team."
 msgstr ""
 
-#: includes/Classes/class-update-posts.php:62
-msgid "Sync Ongoing and that\\'s why Post Update Blocked."
+#: src/app/Dashboard.jsx:83
+msgid "Help Center"
 msgstr ""
 
-#: includes/Classes/class-update-posts.php:101
-msgid "Response Error!"
+#: src/app/Dashboard.jsx:85
+msgid ""
+"For the fastest response, start a live chat on linkboss.io or inside the "
+"LinkBoss app."
 msgstr ""
 
-#: includes/Classes/class-update-posts.php:113
+#: src/app/Dashboard.jsx:102
+#: src/app/dashboard/components/health-strip.jsx:44
+msgid "Dashboard"
+msgstr ""
+
+#: src/app/Dashboard.jsx:108
+#: src/app/components/Sync.jsx:104
+#: src/app/components/Sync.jsx:116
+#: src/app/components/includes/SetupWizard.jsx:171
+msgid "Sync"
+msgstr ""
+
+#: src/app/Dashboard.jsx:114
+#: src/app/components/AdvancedSyncSettings.jsx:27
+msgid "Advanced Sync Settings"
+msgstr ""
+
+#: src/app/Dashboard.jsx:121
+#: src/app/components/Settings.jsx:619
+#: src/app/components/Settings.jsx:631
+msgid "Connection"
+msgstr ""
+
+#: src/app/Dashboard.jsx:127
+#: src/app/components/UrlExtractor.jsx:336
+msgid "URL Extractor"
+msgstr ""
+
+#: src/app/Dashboard.jsx:133
+msgid "Tutorials"
+msgstr ""
+
+#: src/app/Dashboard.jsx:139
+msgid "Reviews"
+msgstr ""
+
+#: src/app/Dashboard.jsx:145
+msgid "FAQs"
+msgstr ""
+
+#: src/app/Dashboard.jsx:255
+#: src/app/Dashboard.jsx:256
+#: src/app/Dashboard.jsx:336
+msgid "Hide Menu"
+msgstr ""
+
+#: src/app/Dashboard.jsx:255
+#: src/app/Dashboard.jsx:256
+#: src/app/Dashboard.jsx:336
+msgid "Show Menu"
+msgstr ""
+
+#: includes/Classes/class-update-posts.php:127
+#: src/app/components/Sync.jsx:65
 msgid "No data to Update"
 msgstr ""
 
-#: includes/Classes/class-sync-posts.php:72
+#: includes/Classes/class-update-posts.php:147
+msgid "Sync Ongoing and that's why Post Update Blocked."
+msgstr ""
+
+#: includes/Classes/class-update-posts.php:155
+#: includes/Classes/class-update-posts.php:177
+msgid "Re-authenticating with LinkBoss. Please try again."
+msgstr ""
+
+#: includes/Classes/class-update-posts.php:182
+msgid "Site has been removed from LinkBoss app. Please re-add it."
+msgstr ""
+
+#: includes/Classes/class-update-posts.php:189
+msgid "Could not reach LinkBoss: %s"
+msgstr ""
+
+# %s: HTTP status code
+#: includes/Classes/class-update-posts.php:191
+#: includes/Classes/class-remote.php:216
+msgid "LinkBoss answered HTTP %s"
+msgstr ""
+
+#: includes/Classes/class-update-posts.php:528
+msgid "Category description updated for term ID: "
+msgstr ""
+
+#: includes/Classes/class-update-posts.php:535
+msgid "Failed to update category description for term ID: "
+msgstr ""
+
+#: includes/Classes/class-sync-posts.php:233
 msgid "Please Try Again."
 msgstr ""
 
-#: includes/Classes/class-sync-posts.php:472
+#: includes/Classes/class-sync-posts.php:1033
 msgid "Something went wrong!"
 msgstr ""
 
-#: includes/Classes/class-sync-posts-api.php:122
+#: includes/Classes/class-sync-posts-api.php:107
 #: includes/Classes/class-init.php:131
 #: includes/Classes/class-init.php:162
 msgid "Oops, Init is not found."
 msgstr ""
 
-#: includes/Classes/class-sync-posts-api.php:133
+#: includes/Classes/class-sync-posts-api.php:118
 msgid "Oops, Action is not found."
 msgstr ""
 
-#: includes/Classes/class-sync-posts-api.php:228
+#: includes/Classes/class-sync-posts-api.php:291
 msgid "Posts are up to date."
 msgstr ""
 
-#: includes/Classes/class-sync-posts-api.php:334
+#: includes/Classes/class-sync-posts-api.php:366
+msgid "You can not sync 0 URLs! Prepare the data first!"
+msgstr ""
+
+#: includes/Classes/class-sync-posts-api.php:483
 msgid "There is no waiting Batch, all data sync already."
 msgstr ""
 
-#: includes/Classes/class-sync-posts-api.php:400
+#: includes/Classes/class-sync-posts-api.php:568
+msgid "Some content did not reach LinkBoss"
+msgstr ""
+
+#: includes/Classes/class-sync-posts-api.php:569
+msgid ""
+"Not everything arrived, so nothing was removed from LinkBoss. Please run "
+"the sync again."
+msgstr ""
+
+#: includes/Classes/class-sync-posts-api.php:611
 msgid "If you need to re-sync, follow this guide - "
 msgstr ""
 
-#: includes/Classes/class-settings.php:121
-#: includes/Classes/class-settings.php:205
-#: includes/Classes/class-settings.php:230
+#: includes/Classes/class-settings.php:131
 #: includes/Classes/class-settings.php:290
+#: includes/Classes/class-settings.php:306
+#: includes/Classes/class-settings.php:530
 #: includes/Classes/class-init.php:147
-#: includes/Classes/class-init.php:188
+#: includes/Classes/class-init.php:232
 msgid "Oops, Settings is not found."
 msgstr ""
 
-#: includes/Classes/class-settings.php:129
-msgid "Oops, API key is not found."
-msgstr ""
-
-#: includes/Classes/class-settings.php:145
+#: includes/Classes/class-settings.php:148
 msgid "Oops, Post types are not found."
 msgstr ""
 
-#: includes/Classes/class-settings.php:153
-#: includes/Classes/class-settings.php:238
+#: includes/Classes/class-settings.php:160
+#: includes/Classes/class-settings.php:314
 msgid "Oops, Custom Query is not found."
 msgstr ""
 
-#: includes/Classes/class-settings.php:184
-#: includes/Classes/class-settings.php:387
+#: includes/Classes/class-settings.php:191
 msgid "Oops, Categories are not found."
 msgstr ""
 
-#: includes/Classes/class-settings.php:193
-#: includes/Classes/class-settings.php:265
-msgid "Oops, Sync Speed is not found."
+#: includes/Classes/class-settings.php:250
+msgid "URL is required."
 msgstr ""
 
-#: includes/Classes/class-settings.php:244
+#: includes/Classes/class-settings.php:261
+msgid "No post found for URL: %s"
+msgstr ""
+
+#: includes/Classes/class-settings.php:271
+msgid "Post ID found successfully"
+msgstr ""
+
+#: includes/Classes/class-settings.php:320
 msgid "Oops, Custom Query is not saved."
 msgstr ""
 
-#: includes/Classes/class-notices.php:45
-msgid "LinkBoss API Key is not set. Please set it from "
+#: includes/Classes/class-settings.php:344
+msgid "Oops, Sync Speed is not found."
 msgstr ""
 
-#: includes/Classes/class-notices.php:45
-#: includes/Classes/class-notices.php:51
-msgid "here"
+#: includes/Classes/class-settings.php:420
+msgid "Oops, no URLs were provided to restore."
 msgstr ""
 
-#: includes/Classes/class-notices.php:51
-msgid "LinkBoss Access Token is not found. Please save the settings from "
+#: includes/Classes/class-settings.php:568
+msgid "Access token not found. Please authenticate first."
 msgstr ""
 
-#: includes/Classes/class-notices.php:62
+#: includes/Classes/class-settings.php:608
+msgid "Unauthorized. Please try again."
+msgstr ""
+
+#: includes/Classes/class-remote.php:97
+msgid "retrying shortly"
+msgstr ""
+
+# %s: why the secret couldn't be fetched
+#: includes/Classes/class-remote.php:101
+msgid "Could not get the LinkBoss webhook secret (%s)."
+msgstr ""
+
+#: includes/Classes/class-remote.php:146
+msgid "Unknown command."
+msgstr ""
+
+#: includes/Classes/class-remote.php:186
+msgid "site not connected: no access token"
+msgstr ""
+
+# %s: network or SSL error
+#: includes/Classes/class-remote.php:208
+msgid "could not reach LinkBoss: %s"
+msgstr ""
+
+#: includes/Classes/class-remote.php:224
+msgid "LinkBoss sent no secret"
+msgstr ""
+
+#: includes/Classes/class-remote.php:255
+msgid "Invalid LinkBoss signature."
+msgstr ""
+
+#: includes/Classes/class-notices.php:135
 msgid ""
 "LinkBoss functionality may not work due to the deactivation of WordPress "
-"Cron. Please enable it to sync posts. (Ignore if you use server cron)"
+"Cron. Please enable it to sync posts. ( Ignore/Close Notice if you use "
+"server cron )"
 msgstr ""
 
-#: includes/Classes/class-init.php:575
-msgid "Meta Batch Synced"
+#: includes/Classes/class-notices.php:167
+msgid ""
+"LinkBoss is not connected. Please connect your WordPress site with LinkBoss "
+"by creating a free account or logging in from the "
 msgstr ""
 
-#: includes/Classes/class-init.php:585
-msgid "No new posts to sync"
+#: includes/Classes/class-notices.php:167
+msgid "setup guide"
 msgstr ""
 
-#: includes/Classes/class-cron.php:189
-#: includes/Classes/class-cron.php:217
+#: includes/Classes/class-notices.php:172
+msgid ""
+"LinkBoss Access Token is not found. Please connect your WordPress site with "
+"LinkBoss from the "
+msgstr ""
+
+#: includes/Classes/class-notices.php:172
+#: includes/Classes/class-notices.php:178
+msgid "Connection Tab"
+msgstr ""
+
+#: includes/Classes/class-notices.php:178
+msgid "This site was removed from the LinkBoss app. Please reconnect it from the "
+msgstr ""
+
+#: includes/Classes/class-dashboard.php:246
+#: includes/Classes/class-dashboard.php:318
+#: includes/Classes/class-dashboard.php:379
+#: includes/Classes/class-dashboard.php:424
+msgid "Permission denied."
+msgstr ""
+
+#: includes/Classes/class-dashboard.php:263
+#: src/app/components/UrlExtractor.jsx:358
+#: src/app/dashboard/components/cards/category-distribution-card.jsx:100
+msgid "Category"
+msgstr ""
+
+#: includes/Classes/class-dashboard.php:289
+msgid "Product Category"
+msgstr ""
+
+#: includes/Classes/class-dashboard.php:324
+msgid "Invalid category identifier."
+msgstr ""
+
+#: includes/Classes/class-dashboard.php:331
+msgid "Invalid taxonomy or term ID."
+msgstr ""
+
+#: includes/Classes/class-dashboard.php:395
+#: src/app/components/UrlExtractor.jsx:362
+msgid "Tag"
+msgstr ""
+
+#: includes/Classes/class-dashboard.php:430
+msgid "Invalid tag identifier."
+msgstr ""
+
+#: includes/Classes/class-dashboard.php:438
+msgid "Invalid taxonomy or term ID for tag."
+msgstr ""
+
+#: includes/Classes/class-cron.php:255
+#: includes/Classes/class-cron.php:283
 msgid "Custom Schedule"
 msgstr ""
 
-#: includes/Classes/class-auth.php:121
+#: includes/Classes/class-connect.php:241
+#: includes/Classes/class-connect.php:406
+#: includes/Classes/class-auth.php:130
 msgid "Nonce verification failed, please refresh the page & try again!"
 msgstr ""
 
-#: includes/Classes/class-auth.php:140
+#: includes/Classes/class-connect.php:460
+msgid "Site disconnected from LinkBoss."
+msgstr ""
+
+#: includes/Classes/class-auth.php:149
 msgid "API key is required."
 msgstr ""
 
-#: includes/Classes/class-auth.php:177
+#: includes/Classes/class-auth.php:168
+#: includes/Classes/class-auth.php:389
 msgid "Failed to connect to the authentication server."
 msgstr ""
 
-#: includes/Classes/class-auth.php:192
+#: includes/Classes/class-auth.php:180
 msgid "Unexpected error occurred."
 msgstr ""
 
-#: includes/Classes/class-auth.php:195
+#: includes/Classes/class-auth.php:183
 msgid ""
 " This site may have been removed from the LinkBoss app due to inactivity "
 "within the last 10 minutes. Please re-add the site through the app "
 "dashboard to continue."
 msgstr ""
 
-#: includes/Classes/class-auth.php:201
+#: includes/Classes/class-auth.php:189
 msgid "Unknown error occurred."
 msgstr ""
 
-#: includes/Classes/class-auth.php:230
+#: includes/Classes/class-auth.php:223
 msgid "API key verified successfully."
 msgstr ""
 
-#: src/app/components/Welcome.jsx:131
-#: src/app/components/Blog.jsx:52
-#: src/app/components/includes/SyncSettings.jsx:225
-#: src/app/components/includes/Prepare.jsx:121
-msgid "Loading"
+#: includes/Classes/class-auth.php:399
+msgid "Connection failed."
 msgstr ""
 
-#: src/app/components/Sync.jsx:18
-msgid "Sync your data with LinkBoss App."
+#: includes/Classes/class-auth.php:421
+msgid "Invalid response from the authentication server."
 msgstr ""
 
-#: src/app/components/Settings.jsx:129
-msgid "System Settings"
+#: includes/Classes/class-app-dashboard.php:142
+msgid "Access token not found. Please connect first."
 msgstr ""
 
-#: src/app/components/Settings.jsx:132
+#: src/app/ui/sheet.jsx:49
+#: src/app/components/Notice.jsx:41
+msgid "Close"
+msgstr ""
+
+#: src/app/dashboard/DashboardPage.jsx:34
+msgid "Overview"
+msgstr ""
+
+#: src/app/dashboard/DashboardPage.jsx:35
+msgid "Link fixes"
+msgstr ""
+
+#: src/app/dashboard/DashboardPage.jsx:36
+#: src/app/dashboard/components/charts/search-trend-chart.jsx:44
+msgid "Search performance"
+msgstr ""
+
+#: src/app/dashboard/DashboardPage.jsx:37
+msgid "Search opportunities"
+msgstr ""
+
+#: src/app/dashboard/DashboardPage.jsx:93
+msgid "Couldn't load the dashboard"
+msgstr ""
+
+#: src/app/dashboard/DashboardPage.jsx:96
+msgid "Check the connection to LinkBoss and try again."
+msgstr ""
+
+#: src/app/dashboard/DashboardPage.jsx:101
+msgid "Try again"
+msgstr ""
+
+#: src/app/dashboard/DashboardPage.jsx:103
+msgid "Open Connection"
+msgstr ""
+
+#: src/app/dashboard/DashboardPage.jsx:112
+msgid "this site"
+msgstr ""
+
+#: src/app/dashboard/DashboardPage.jsx:117
+msgid "Tools"
+msgstr ""
+
+# %s: site domain
+#: src/app/dashboard/DashboardPage.jsx:121
+msgid "Access SEO tools for %s"
+msgstr ""
+
+#: src/app/dashboard/DashboardPage.jsx:124
+msgid "Client report"
+msgstr ""
+
+# %s: site domain
+#: src/app/dashboard/DashboardPage.jsx:128
+msgid "Make a PDF report for %s to send to your client"
+msgstr ""
+
+#: src/app/dashboard/DashboardPage.jsx:131
+msgid "Settings"
+msgstr ""
+
+# %s: site domain
+#: src/app/dashboard/DashboardPage.jsx:135
+msgid "Settings for %s"
+msgstr ""
+
+#: src/app/dashboard/DashboardPage.jsx:146
+msgid "Fix Orphans"
+msgstr ""
+
+#: src/app/dashboard/DashboardPage.jsx:147
+msgid "Fix Deadends"
+msgstr ""
+
+#: src/app/dashboard/DashboardPage.jsx:149
+msgid "Fix All Orphans & Dead-Ends in 1 Click"
+msgstr ""
+
+#: src/app/dashboard/DashboardPage.jsx:150
 msgid ""
-"It is important to be aware of your system settings and make sure that they "
-"are correctly configured for optimal performance."
+"AI matches every page to the best match and inserts links automatically - "
+"safely reversible from Bulk 2.0."
 msgstr ""
 
-#: src/app/components/Settings.jsx:144
-msgid "Connect your WP site with LinkBoss App"
+#: src/app/dashboard/DashboardPage.jsx:162
+msgid "Refreshing?"
 msgstr ""
 
-#: src/app/components/Settings.jsx:175
-msgid "Save Settings"
+#: src/app/dashboard/DashboardPage.jsx:162
+msgid "Refresh"
 msgstr ""
 
-#: src/app/components/Settings.jsx:181
-msgid "Authentication Process:"
+#: src/app/dashboard/DashboardPage.jsx:168
+msgid "Load the latest data from LinkBoss, e.g. after fixing issues in the app"
 msgstr ""
 
-#: src/app/components/Footer.jsx:22
-msgid "Thank You for Using "
+#: src/app/dashboard/DashboardPage.jsx:174
+#: src/app/dashboard/DashboardPage.jsx:277
+msgid "Open LinkBoss app"
 msgstr ""
 
-#: src/app/components/Footer.jsx:24
-msgid "All rights reserved."
+#: src/app/dashboard/DashboardPage.jsx:269
+msgid "Your linking tools are in the LinkBoss app"
 msgstr ""
 
-#: src/app/components/Footer.jsx:38
-msgid "Follow us on Facebook"
-msgstr ""
-
-#: src/app/components/Blog.jsx:59
-msgid "No internet connection. Please check your connection and try again."
-msgstr ""
-
-#: src/app/components/includes/SyncSettings.jsx:127
-msgid "Query Settings Saved"
-msgstr ""
-
-#: src/app/components/includes/SyncSettings.jsx:174
-msgid "Sync Speed Saved"
-msgstr ""
-
-#: src/app/components/includes/SyncSettings.jsx:186
-msgid "Are you sure?"
-msgstr ""
-
-#: src/app/components/includes/SyncSettings.jsx:187
-msgid "You won\\'t be able to revert this!"
-msgstr ""
-
-#: src/app/components/includes/SyncSettings.jsx:192
-msgid "Yes, reset it!"
-msgstr ""
-
-#: src/app/components/includes/SyncSettings.jsx:204
-msgid "Sync Reset Success."
-msgstr ""
-
-#: src/app/components/includes/SyncSettings.jsx:237
-msgid "Query Builder for Syncing"
-msgstr ""
-
-#: src/app/components/includes/SyncSettings.jsx:240
+#: src/app/dashboard/DashboardPage.jsx:271
 msgid ""
-"You can sync specific articles by filtering them by categories or post "
-"types. Skip this to sync all articles."
+"Build internal links, fix orphan pages and run bulk jobs in the app. This "
+"dashboard shows how your site is doing and takes you to the right tool."
 msgstr ""
 
-#: src/app/components/includes/SyncSettings.jsx:243
-msgid "Select Post Types"
+#: src/app/dashboard/DashboardPage.jsx:283
+#: src/app/dashboard/components/dashboard-banner.jsx:60
+msgid "Dismiss"
 msgstr ""
 
-#: src/app/components/includes/SyncSettings.jsx:256
-msgid "Select Categories"
+#: src/app/dashboard/DashboardPage.jsx:312
+msgid "Update WordPress to see the dashboard"
 msgstr ""
 
-#: src/app/components/includes/SyncSettings.jsx:272
-msgid "Saving..."
-msgstr ""
-
-#: src/app/components/includes/SyncSettings.jsx:272
-msgid "Save Query"
-msgstr ""
-
-#: src/app/components/includes/SyncSettings.jsx:278
-msgid "Sync Speed"
-msgstr ""
-
-#: src/app/components/includes/SyncSettings.jsx:281
+#: src/app/dashboard/DashboardPage.jsx:313
 msgid ""
-"Configure the sync speed for syncing posts with LinkBoss App. Sometimes you "
-"may need to slow down the sync speed to avoid server load."
+"The dashboard needs WordPress 6.2 or newer. Your full dashboard is always "
+"available in the LinkBoss app."
 msgstr ""
 
-#: src/app/components/includes/SyncSettings.jsx:301
-msgid "Save Sync Speed"
+#: src/app/dashboard/DashboardPage.jsx:320
+msgid "Open LinkBoss"
 msgstr ""
 
-#: src/app/components/includes/SyncSettings.jsx:307
-#: src/app/components/includes/SyncSettings.jsx:315
-msgid "Reset Sync"
+#: src/app/dashboard/DashboardPage.jsx:329
+msgid "Connect this site to LinkBoss"
 msgstr ""
 
-#: src/app/components/includes/SyncSettings.jsx:310
-msgid "This will remove all the queue posts and start syncing from the beginning."
-msgstr ""
-
-#: src/app/components/includes/SyncPosts.jsx:153
+#: src/app/dashboard/DashboardPage.jsx:330
 msgid ""
-"Please Connect your WordPress site with LinkBoss APP by API Key from "
-"Settings."
+"Once the site is connected and synced, its link health, fixes and search "
+"data show up here."
 msgstr ""
 
-#: src/app/components/includes/SyncPosts.jsx:280
-msgid "Click to Sync Now"
+#: src/app/dashboard/DashboardPage.jsx:336
+#: src/app/components/includes/SetupWizard.jsx:170
+msgid "Connect"
 msgstr ""
 
-#: src/app/components/includes/SyncPosts.jsx:281
-msgid "for a seamless experience, process may take a while."
+#: src/app/dashboard/DashboardPage.jsx:339
+#: src/app/components/Sync.jsx:182
+#: src/app/components/Settings.jsx:638
+msgid "Setup guide"
 msgstr ""
 
-#: src/app/components/includes/SyncPosts.jsx:296
+#: src/app/components/UrlExtractor.jsx:54
+msgid "Failed to load categories."
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:58
+msgid "An error occurred while fetching categories."
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:83
+msgid "Failed to load tags."
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:87
+msgid "An error occurred while fetching tags."
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:131
+msgid "No published posts found in this category."
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:134
+msgid "Failed to extract category URLs."
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:138
+msgid "An error occurred while extracting category URLs."
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:151
+#: src/app/components/UrlExtractor.jsx:227
+msgid "Failed to copy URLs to clipboard."
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:171
+#: src/app/components/UrlExtractor.jsx:247
+msgid "CSV export is not supported in your browser."
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:207
+msgid "No published posts found with this tag."
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:210
+msgid "Failed to extract tag URLs."
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:214
+msgid "An error occurred while extracting tag URLs."
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:296
+msgid "Extracting..."
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:296
+msgid "Extract URLs"
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:308
+msgid "Extracted URLs:"
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:314
+msgid "Copied!"
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:314
+msgid "Copy URLs"
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:318
+msgid "Export as CSV"
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:337
+msgid "Extract the content URLs from a category or tag."
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:351
+msgid "Post URL Extractor by Category"
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:352
+msgid "Post URL Extractor by Tag"
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:371
+msgid "Select Category:"
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:372
+msgid "-- Select a Category --"
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:373
+msgid "Loading Categories..."
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:390
+msgid "Select Tag:"
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:391
+msgid "-- Select a Tag --"
+msgstr ""
+
+#: src/app/components/UrlExtractor.jsx:392
+msgid "Loading Tags..."
+msgstr ""
+
+#: src/app/components/Tutorials.jsx:8
+msgid "Automated Internal Linking Tool for SEO (Full LinkBoss Walkthrough)"
+msgstr ""
+
+#: src/app/components/Tutorials.jsx:12
+msgid "How to Integrate WordPress Site with LinkBoss (Easy Step-by-Step Guide)"
+msgstr ""
+
+#: src/app/components/Tutorials.jsx:16
+msgid "Automated Interlinking with LinkBoss Bulk 2.0"
+msgstr ""
+
+#: src/app/components/Tutorials.jsx:20
+msgid "Bulk Automated Interlinking Using Existing Sentences"
+msgstr ""
+
+#: src/app/components/Tutorials.jsx:24
+msgid "How to Fix Orphan Pages FAST - 200+ Pages in Minutes with Bulk 2.0"
+msgstr ""
+
+#: src/app/components/Tutorials.jsx:28
+msgid "How to Build Circular Silo and Fix Orphan Pages Fast"
+msgstr ""
+
+#: src/app/components/Tutorials.jsx:32
+msgid ""
+"How to View Specific Topic Cluster Graph in LinkBoss - Site Structure "
+"Preview"
+msgstr ""
+
+#: src/app/components/Tutorials.jsx:36
+msgid "How to Create Hybrid Circle Silo Network - Most Powerful SEO Silo Structure"
+msgstr ""
+
+#: src/app/components/Tutorials.jsx:40
+msgid "How to Automatically Create Reverse Silo Network Fast to Rank Higher"
+msgstr ""
+
+#: src/app/components/Tutorials.jsx:44
+msgid "How to Create a Serial Silo Network Fast & Easy"
+msgstr ""
+
+#: src/app/components/Tutorials.jsx:48
+msgid "Create a Priority Silo Network in Less Than 2 Minutes with LinkBoss"
+msgstr ""
+
+#: src/app/components/Tutorials.jsx:52
+msgid "How to Connect LinkBoss to Your AI Agent (MCP Setup in 1 Minute)"
+msgstr ""
+
+#: src/app/components/Tutorials.jsx:56
+msgid "Fix Your Internal Linking by Talking to Claude: 5 LinkBoss Workflows"
+msgstr ""
+
+#: src/app/components/Tutorials.jsx:64
+msgid "Video Tutorials"
+msgstr ""
+
+#: src/app/components/Tutorials.jsx:65
+msgid "Watch our tutorials to learn how to use LinkBoss."
+msgstr ""
+
+#: src/app/components/Sync.jsx:58
+#: src/app/components/Sync.jsx:85
+msgid "An error occurred during sync."
+msgstr ""
+
+#: src/app/components/Sync.jsx:61
+msgid "No data to update from LinkBoss."
+msgstr ""
+
+#: src/app/components/Sync.jsx:76
+msgid "All sync attempts failed. Please check logs for details."
+msgstr ""
+
+#: src/app/components/Sync.jsx:81
+msgid "Sync process completed."
+msgstr ""
+
+#: src/app/components/Sync.jsx:105
+#: src/app/components/Sync.jsx:117
+msgid "Sync your data with LinkBoss App to get started!"
+msgstr ""
+
+#: src/app/components/Sync.jsx:123
+#: src/app/components/AdvancedSyncSettings.jsx:69
+msgid "Reset & Full Sync"
+msgstr ""
+
+#: src/app/components/Sync.jsx:126
+msgid ""
+"One-click solution to reset sync data and perform a complete fresh sync. "
+"Use this when you've changed settings (ACF, WooCommerce, query filters) or "
+"experiencing sync issues."
+msgstr ""
+
+#: src/app/components/Sync.jsx:130
+#: src/app/components/includes/SyncPosts.jsx:725
 msgid "Syncing..."
 msgstr ""
 
-#: src/app/components/includes/SyncPosts.jsx:296
-msgid "Sync Now"
+#: src/app/components/Sync.jsx:130
+msgid "Sync from LinkBoss"
 msgstr ""
 
-#: src/app/components/includes/Reviews.jsx:13
+#: src/app/components/Sync.jsx:133
+msgid ""
+"Click this button to manually fetch the latest content updates from the "
+"LinkBoss app. Keep clicking until you see a \"No data to Update\" message. "
+"This is helpful if your automated sync (cron job) is disabled or not "
+"functioning properly."
+msgstr ""
+
+#: src/app/components/Sync.jsx:137
+msgid "Advanced Settings"
+msgstr ""
+
+#: src/app/components/Sync.jsx:139
+msgid ""
+"Access advanced sync settings including custom post types, ACF support, "
+"WooCommerce integration, sync speed configuration, and more."
+msgstr ""
+
+#: src/app/components/Sync.jsx:144
+msgid "Open App"
+msgstr ""
+
+#: src/app/components/Sync.jsx:171
+msgid "Connect your site to start syncing"
+msgstr ""
+
+#: src/app/components/Sync.jsx:173
+msgid ""
+"Create a free LinkBoss account or log in. Your posts & pages sync "
+"automatically right after connecting."
+msgstr ""
+
+#: src/app/components/Sync.jsx:178
+msgid "Connect your site"
+msgstr ""
+
+#: src/app/components/Settings.jsx:45
+msgid "Login failed"
+msgstr ""
+
+#: src/app/components/Settings.jsx:46
+msgid ""
+"Wrong email or password. Please try again. Signed up with Google? Use "
+"\"Continue with Google\" below the form."
+msgstr ""
+
+#: src/app/components/Settings.jsx:50
+msgid "Email not verified"
+msgstr ""
+
+#: src/app/components/Settings.jsx:51
+msgid "Please verify your email address using the link we sent you, then try again."
+msgstr ""
+
+#: src/app/components/Settings.jsx:55
+msgid "Email already registered"
+msgstr ""
+
+#: src/app/components/Settings.jsx:56
+msgid ""
+"An account with this email already exists. Use the \"I am an existing "
+"user\" tab to log in."
+msgstr ""
+
+#: src/app/components/Settings.jsx:60
+msgid "Site already registered"
+msgstr ""
+
+#: src/app/components/Settings.jsx:61
+msgid "This site is registered to another LinkBoss account."
+msgstr ""
+
+#: src/app/components/Settings.jsx:64
+msgid ""
+"If that is your other account, log in to it at app.linkboss.io, delete this "
+"site under Sites, then connect again. Otherwise ask the account owner to "
+"delete it."
+msgstr ""
+
+#: src/app/components/Settings.jsx:68
+msgid "Site limit reached"
+msgstr ""
+
+#: src/app/components/Settings.jsx:69
+msgid ""
+"Your LinkBoss plan has reached its site limit. Remove a site from your "
+"dashboard or upgrade your plan at app.linkboss.io."
+msgstr ""
+
+#: src/app/components/Settings.jsx:73
+msgid "Site URL mismatch"
+msgstr ""
+
+#: src/app/components/Settings.jsx:74
+msgid ""
+"The connection link was created for a different site URL. Please start "
+"again from this site's Connection tab."
+msgstr ""
+
+#: src/app/components/Settings.jsx:79
+msgid "Connection link expired"
+msgstr ""
+
+#: src/app/components/Settings.jsx:80
+msgid ""
+"The connection link has expired or was already used. Please try connecting "
+"again."
+msgstr ""
+
+#: src/app/components/Settings.jsx:84
+msgid "Session expired"
+msgstr ""
+
+#: src/app/components/Settings.jsx:85
+msgid "Your connect session expired. Please try connecting again."
+msgstr ""
+
+#: src/app/components/Settings.jsx:89
+msgid "Too many attempts"
+msgstr ""
+
+#: src/app/components/Settings.jsx:90
+msgid "Too many connection attempts. Please wait a few minutes and try again."
+msgstr ""
+
+#: src/app/components/Settings.jsx:94
+#: src/app/components/Settings.jsx:316
+msgid "Connection failed"
+msgstr ""
+
+#: src/app/components/Settings.jsx:95
+msgid "Something went wrong while connecting to LinkBoss. Please try again."
+msgstr ""
+
+#: src/app/components/Settings.jsx:236
+msgid "Disconnect from LinkBoss?"
+msgstr ""
+
+#: src/app/components/Settings.jsx:237
+msgid ""
+"This stops syncing and disconnects the site. The site stays in your "
+"LinkBoss account, so reconnecting with the same account picks up where you "
+"left off. To connect a different LinkBoss account, delete the site under "
+"Sites at app.linkboss.io first."
+msgstr ""
+
+#: src/app/components/Settings.jsx:240
+#: src/app/components/Settings.jsx:468
+msgid "Disconnect"
+msgstr ""
+
+#: src/app/components/Settings.jsx:264
+msgid "Disconnected"
+msgstr ""
+
+#: src/app/components/Settings.jsx:265
+msgid "Your site is disconnected from LinkBoss."
+msgstr ""
+
+#: src/app/components/Settings.jsx:272
+#: src/app/components/includes/SyncSettings.jsx:349
+#: src/app/components/includes/SyncSettings.jsx:411
+#: src/app/components/includes/SyncSettings.jsx:548
+#: src/app/components/includes/SyncSettings.jsx:821
+#: src/app/components/includes/SyncSettings.jsx:878
+msgid "Error"
+msgstr ""
+
+#: src/app/components/Settings.jsx:273
+msgid "Failed to disconnect. Please try again."
+msgstr ""
+
+#: src/app/components/Settings.jsx:291
+msgid "API key required"
+msgstr ""
+
+#: src/app/components/Settings.jsx:292
+msgid "Please paste the API key from your LinkBoss dashboard."
+msgstr ""
+
+#: src/app/components/Settings.jsx:317
+msgid "Please check the API key and try again."
+msgstr ""
+
+#: src/app/components/Settings.jsx:343
+msgid "Watch Integration Tutorial"
+msgstr ""
+
+#: src/app/components/Settings.jsx:358
+msgid "Advanced: connect manually with an API key"
+msgstr ""
+
+#: src/app/components/Settings.jsx:366
+msgid ""
+"Prefer copying the key? You will find the API key in your LinkBoss "
+"dashboard under the site's settings."
+msgstr ""
+
+#: src/app/components/Settings.jsx:377
+msgid "LinkBoss API key"
+msgstr ""
+
+#: src/app/components/Settings.jsx:387
+msgid "Hide API key"
+msgstr ""
+
+#: src/app/components/Settings.jsx:387
+msgid "Show API key"
+msgstr ""
+
+#: src/app/components/Settings.jsx:393
+msgid "Connecting..."
+msgstr ""
+
+#: src/app/components/Settings.jsx:393
+msgid "Connect with API Key"
+msgstr ""
+
+#: src/app/components/Settings.jsx:403
+msgid "Create your account or log in"
+msgstr ""
+
+#: src/app/components/Settings.jsx:404
+msgid ""
+"Click \"Create Free Account & Connect\", or log in with your existing "
+"LinkBoss email & password or Google account."
+msgstr ""
+
+#: src/app/components/Settings.jsx:407
+msgid "Your site connects automatically"
+msgstr ""
+
+#: src/app/components/Settings.jsx:408
+msgid "You will be redirected back here ? no API key to copy or paste."
+msgstr ""
+
+#: src/app/components/Settings.jsx:411
+msgid "Your first sync starts on its own"
+msgstr ""
+
+#: src/app/components/Settings.jsx:412
+msgid ""
+"Your posts & pages sync to LinkBoss right after connecting. You can sync "
+"again any time from the \"Sync\" tab."
+msgstr ""
+
+#: src/app/components/Settings.jsx:419
+msgid "Connected!"
+msgstr ""
+
+#: src/app/components/Settings.jsx:420
+msgid "Your site is now connected to LinkBoss."
+msgstr ""
+
+#: src/app/components/Settings.jsx:432
+msgid "This site was removed from the LinkBoss app. Log in below to reconnect it."
+msgstr ""
+
+#: src/app/components/Settings.jsx:445
+msgid "Site connected"
+msgstr ""
+
+#: src/app/components/Settings.jsx:446
+msgid "Active"
+msgstr ""
+
+#: src/app/components/Settings.jsx:450
+msgid "is connected and syncing with the LinkBoss app."
+msgstr ""
+
+#: src/app/components/Settings.jsx:457
+#: src/app/components/includes/SyncPosts.jsx:423
+#: src/app/components/includes/SetupWizard.jsx:144
+msgid "Open LinkBoss App"
+msgstr ""
+
+#: src/app/components/Settings.jsx:468
+msgid "Disconnecting..."
+msgstr ""
+
+#: src/app/components/Settings.jsx:481
+msgid "I am a new user"
+msgstr ""
+
+#: src/app/components/Settings.jsx:482
+msgid "I am an existing user"
+msgstr ""
+
+#: src/app/components/Settings.jsx:487
+msgid "Create a Free Account & Connect"
+msgstr ""
+
+#: src/app/components/Settings.jsx:490
+msgid ""
+"Create a free LinkBoss account with your email ? your site connects "
+"automatically right after."
+msgstr ""
+
+#: src/app/components/Settings.jsx:501
+msgid "Create Free Account & Connect"
+msgstr ""
+
+#: src/app/components/Settings.jsx:502
+#: src/app/components/Settings.jsx:547
+msgid "Preparing..."
+msgstr ""
+
+#: src/app/components/Settings.jsx:508
+#: src/app/components/Settings.jsx:546
+msgid "Log In & Connect"
+msgstr ""
+
+#: src/app/components/Settings.jsx:511
+msgid ""
+"Already have a LinkBoss account? Log in and this site connects "
+"automatically."
+msgstr ""
+
+#: src/app/components/Settings.jsx:516
+msgid "Email"
+msgstr ""
+
+#: src/app/components/Settings.jsx:526
+msgid "Password"
+msgstr ""
+
+#: src/app/components/Settings.jsx:536
+msgid "Hide password"
+msgstr ""
+
+#: src/app/components/Settings.jsx:536
+msgid "Show password"
+msgstr ""
+
+#: src/app/components/Settings.jsx:555
+msgid "Forgot password?"
+msgstr ""
+
+#: src/app/components/Settings.jsx:566
+msgid "or"
+msgstr ""
+
+#: src/app/components/Settings.jsx:578
+msgid "Continue with Google"
+msgstr ""
+
+#: src/app/components/Settings.jsx:581
+msgid "Opens the LinkBoss sign-in page ? pick \"Continue with Google\" there."
+msgstr ""
+
+#: src/app/components/Settings.jsx:589
+msgid "How it works"
+msgstr ""
+
+#: src/app/components/Settings.jsx:620
+#: src/app/components/Settings.jsx:632
+msgid ""
+"Connect your WordPress site with LinkBoss ? create a free account or log "
+"in. No API key needed."
+msgstr ""
+
+#: src/app/components/Reviews.jsx:9
+msgid "High Voltage SEO"
+msgstr ""
+
+#: src/app/components/Reviews.jsx:11
+msgid ""
+"The first tool I?ve seen take scientific approach to internal linking. "
+"Their silo presets automatically adjust for crawl depth and topical "
+"authority, and make internal link optimization easy for large sites or "
+"small."
+msgstr ""
+
+#: src/app/components/Reviews.jsx:15
 msgid "Semantic SEO Specialist"
 msgstr ""
 
-#: src/app/components/includes/Reviews.jsx:15
+#: src/app/components/Reviews.jsx:17
 msgid ""
 "My compliments for Linkboss. One of the few SaaS grabbing my attention "
 "(I?ve bought the LTD)."
 msgstr ""
 
-#: src/app/components/includes/Reviews.jsx:19
-msgid "ConchHouse Owner"
-msgstr ""
-
-#: src/app/components/includes/Reviews.jsx:21
-msgid ""
-"I have 50K+ pages sites and I?ve been using LinkBoss to interlink for all "
-"these websites. The growth has been very noticeable since I?ve started "
-"using LinkBoss."
-msgstr ""
-
-#: src/app/components/includes/Reviews.jsx:25
+#: src/app/components/Reviews.jsx:21
 msgid "SEO Veteran"
 msgstr ""
 
-#: src/app/components/includes/Reviews.jsx:27
+#: src/app/components/Reviews.jsx:23
 msgid ""
 "As someone who?s spent countless hours manually interlinking posts, this "
 "tool is seriously impressive. I?ve started using it and honestly, what used "
 "to take me hours now takes minutes."
 msgstr ""
 
-#: src/app/components/includes/Reviews.jsx:31
+#: src/app/components/Reviews.jsx:27
 msgid "SEO Agency Owner"
 msgstr ""
 
-#: src/app/components/includes/Reviews.jsx:33
+#: src/app/components/Reviews.jsx:29
 msgid ""
 "It saves me a lot of time and helps me build healthy internal links on my "
 "website (contrary to most of the tools online). I?m using it on one of my "
 "main website."
 msgstr ""
 
-#: src/app/components/includes/Reviews.jsx:37
+#: src/app/components/Reviews.jsx:33
 msgid "Founder, ZimmWriter"
 msgstr ""
 
-#: src/app/components/includes/Reviews.jsx:39
+#: src/app/components/Reviews.jsx:35
 msgid ""
 "I was reviewing it and found it so good. I had to get the highest plan. I?m "
 "going to use it extensively in some of my videos on the sites I?m making."
 msgstr ""
 
-#: src/app/components/includes/Reviews.jsx:43
+#: src/app/components/Reviews.jsx:39
 msgid "Intermet Marketer"
 msgstr ""
 
-#: src/app/components/includes/Reviews.jsx:45
+#: src/app/components/Reviews.jsx:41
 msgid ""
 "After a year of using it, I can confidently say it?s the most innovative "
 "internal linking tool I?ve seen in ages. The developers actually "
 "listen/implement changes"
 msgstr ""
 
-#: src/app/components/includes/Reviews.jsx:49
+#: src/app/components/Reviews.jsx:45
 msgid "Founder, Upgraded.id"
 msgstr ""
 
-#: src/app/components/includes/Reviews.jsx:51
+#: src/app/components/Reviews.jsx:47
 msgid ""
 "Easy to use, effortlessly insert interlinks that are contextually relevant "
 "with bulk link processing. A true saver for someone who manages several "
 "blogs like me."
 msgstr ""
 
-#: src/app/components/includes/Reviews.jsx:55
+#: src/app/components/Reviews.jsx:51
 msgid "Founder, KeywordChef"
 msgstr ""
 
-#: src/app/components/includes/Reviews.jsx:57
+#: src/app/components/Reviews.jsx:53
 msgid ""
 "I just tried it and it found all my orphaned pages to link to. They even "
 "have a smart link feature to generate new paragraphs in case there aren?t "
 "any good places for links."
 msgstr ""
 
-#: src/app/components/includes/Reviews.jsx:61
+#: src/app/components/Reviews.jsx:57
 msgid "Founder, Agility Writer"
 msgstr ""
 
-#: src/app/components/includes/Reviews.jsx:63
+#: src/app/components/Reviews.jsx:59
 msgid ""
 "Game-changer for internal linking of existing posts. Their suggestions make "
 "the process incredibly smooth and accurate. If you?re looking to fix orphan "
@@ -593,60 +1390,1835 @@ msgid ""
 "considering."
 msgstr ""
 
-#: src/app/components/includes/Reviews.jsx:154
+#: src/app/components/Reviews.jsx:66
+msgid "5 out of 5 stars"
+msgstr ""
+
+#: src/app/components/Reviews.jsx:76
+msgid "What our customers say about us."
+msgstr ""
+
+#: src/app/components/Reviews.jsx:77
 msgid "Read what our customers have to say about their experience with LinkBoss."
 msgstr ""
 
-#: src/app/components/includes/PrepareReports.jsx:21
+#: src/app/components/Notice.jsx:23
+msgid "Error fetching notices."
+msgstr ""
+
+#: src/app/components/Nav.jsx:28
+msgid "Staging"
+msgstr ""
+
+#: src/app/components/Nav.jsx:34
+msgid "Build Links in Bulk"
+msgstr ""
+
+#: src/app/components/Footer.jsx:8
+msgid "Follow us on Facebook"
+msgstr ""
+
+#: src/app/components/Footer.jsx:9
+msgid "Follow us on X"
+msgstr ""
+
+#: src/app/components/Footer.jsx:10
+msgid "Follow us on LinkedIn"
+msgstr ""
+
+#: src/app/components/Footer.jsx:11
+msgid "Follow us on YouTube"
+msgstr ""
+
+#: src/app/components/Footer.jsx:18
+msgid "Thank You for Using "
+msgstr ""
+
+#: src/app/components/Footer.jsx:23
+msgid "All rights reserved."
+msgstr ""
+
+#: src/app/components/FAQs.jsx:103
+msgid "FAQ (Frequently asked questions)"
+msgstr ""
+
+#: src/app/components/FAQs.jsx:104
+msgid "Frequently asked questions about LinkBoss."
+msgstr ""
+
+#: src/app/components/AdvancedSyncSettings.jsx:28
+msgid "Configure advanced settings for syncing your data with LinkBoss App."
+msgstr ""
+
+#: src/app/components/AdvancedSyncSettings.jsx:32
+#: src/app/components/AdvancedSyncSettings.jsx:77
+msgid "Back to Sync"
+msgstr ""
+
+#: src/app/components/AdvancedSyncSettings.jsx:38
+msgid ""
+"These advanced settings allow you to fine-tune how LinkBoss syncs your "
+"content. Changes to these settings may require a Reset & Full Sync to take "
+"effect."
+msgstr ""
+
+#: src/app/components/AdvancedSyncSettings.jsx:51
+msgid "Quick Reset & Full Sync"
+msgstr ""
+
+#: src/app/components/AdvancedSyncSettings.jsx:55
+msgid "About Quick Reset & Full Sync"
+msgstr ""
+
+#: src/app/components/AdvancedSyncSettings.jsx:58
+msgid ""
+"One-click solution to reset and perform a complete fresh sync. Useful after "
+"changing settings."
+msgstr ""
+
+#: src/app/components/AdvancedSyncSettings.jsx:63
+msgid ""
+"Use this one-click solution to reset sync data and perform a complete fresh "
+"sync. This is especially useful after changing settings like ACF support, "
+"WooCommerce sync, or query filters."
+msgstr ""
+
+#: src/app/dashboard/components/stat-tile.jsx:41
+msgid "Unavailable right now"
+msgstr ""
+
+#: src/app/dashboard/components/section-card.jsx:44
+msgid "About %s"
+msgstr ""
+
+# %s: card title
+#: src/app/dashboard/components/section-card.jsx:69
+msgid "Couldn't load %s"
+msgstr ""
+
+#: src/app/dashboard/components/section-card.jsx:71
+msgid "Try syncing the site or reload the page."
+msgstr ""
+
+#: src/app/dashboard/components/one-click-fix-button.jsx:6
+msgid "1-Click Fix"
+msgstr ""
+
+#: src/app/dashboard/components/issue-list-card.jsx:46
+msgid "%s hidden · Manage"
+msgstr ""
+
+#: src/app/dashboard/components/issue-list-card.jsx:82
+#: src/app/dashboard/components/cards/insecure-http-links-card.jsx:84
+#: src/app/dashboard/components/cards/cannibalization-detail-panel.jsx:50
+msgid "Fix in LinkBoss"
+msgstr ""
+
+#: src/app/dashboard/components/issue-list-card.jsx:84
+msgid "Fix"
+msgstr ""
+
+#: src/app/dashboard/components/issue-list-card.jsx:90
+msgid "Open page"
+msgstr ""
+
+#: src/app/dashboard/components/health-strip.jsx:21
+#: src/app/components/includes/PrepareReports.jsx:22
+#: src/app/dashboard/components/cards/top-performers-card.jsx:99
+#: src/app/dashboard/components/cards/new-discoveries-card.jsx:71
 msgid "Pages"
 msgstr ""
 
-#: src/app/components/includes/PrepareReports.jsx:22
-msgid "Posts"
+#: src/app/dashboard/components/health-strip.jsx:21
+msgid "Pages analyzed on this site."
 msgstr ""
 
-#: src/app/components/includes/PrepareReports.jsx:23
+#: src/app/dashboard/components/health-strip.jsx:23
+#: src/app/dashboard/components/cards/category-distribution-card.jsx:32
+msgid "Categories"
+msgstr ""
+
+#: src/app/dashboard/components/health-strip.jsx:25
+msgid "Categories found on this site."
+msgstr ""
+
+#: src/app/dashboard/components/health-strip.jsx:28
+msgid "Internal links"
+msgstr ""
+
+#: src/app/dashboard/components/health-strip.jsx:30
+msgid "Links between pages of this site."
+msgstr ""
+
+#: src/app/dashboard/components/health-strip.jsx:33
+msgid "External links"
+msgstr ""
+
+#: src/app/dashboard/components/health-strip.jsx:35
+msgid "Links pointing to other websites."
+msgstr ""
+
+#: src/app/dashboard/components/health-strip.jsx:46
+msgid "In-content linking health"
+msgstr ""
+
+#: src/app/dashboard/components/health-strip.jsx:52
+msgid "Open the link health breakdown"
+msgstr ""
+
+#: src/app/dashboard/components/health-strip.jsx:75
+msgid "Analyzing?"
+msgstr ""
+
+# %s: relative time, e.g. "2 hours ago"
+#: src/app/dashboard/components/health-strip.jsx:81
+msgid "Calculated %s"
+msgstr ""
+
+#: src/app/dashboard/components/health-strip.jsx:87
+msgid "Out of date"
+msgstr ""
+
+#: src/app/dashboard/components/health-strip.jsx:98
+msgid "Not calculated yet · Calculate"
+msgstr ""
+
+#: src/app/dashboard/components/health-strip.jsx:116
+msgid "View breakdown"
+msgstr ""
+
+#: src/app/dashboard/components/health-strip.jsx:149
+msgid "Internal"
+msgstr ""
+
+#: src/app/dashboard/components/health-strip.jsx:152
+msgid "External"
+msgstr ""
+
+#: src/app/dashboard/components/gsc-integration-banner.jsx:9
+msgid "Daily performance"
+msgstr ""
+
+#: src/app/dashboard/components/gsc-integration-banner.jsx:10
+msgid "Clicks, impressions and CTR over time"
+msgstr ""
+
+#: src/app/dashboard/components/gsc-integration-banner.jsx:14
+msgid "Top keywords & pages"
+msgstr ""
+
+#: src/app/dashboard/components/gsc-integration-banner.jsx:15
+msgid "What drives traffic to the site"
+msgstr ""
+
+#: src/app/dashboard/components/gsc-integration-banner.jsx:19
+#: src/app/dashboard/components/cards/ranking-movement-card.jsx:24
+msgid "Ranking movement"
+msgstr ""
+
+#: src/app/dashboard/components/gsc-integration-banner.jsx:20
+msgid "Which keywords move up or down"
+msgstr ""
+
+#: src/app/dashboard/components/gsc-integration-banner.jsx:24
+#: src/app/dashboard/components/sections/overview-tab.jsx:217
+#: src/app/dashboard/components/cards/downtrending-pages-card.jsx:33
+msgid "Downtrending pages"
+msgstr ""
+
+#: src/app/dashboard/components/gsc-integration-banner.jsx:25
+msgid "Catch pages losing traffic early"
+msgstr ""
+
+#: src/app/dashboard/components/gsc-integration-banner.jsx:29
+#: src/app/dashboard/components/sections/overview-tab.jsx:198
+#: src/app/dashboard/components/cards/search-cannibalization-list-card.jsx:12
+msgid "Keyword cannibalization"
+msgstr ""
+
+#: src/app/dashboard/components/gsc-integration-banner.jsx:30
+msgid "Pages competing for one query"
+msgstr ""
+
+#: src/app/dashboard/components/gsc-integration-banner.jsx:34
+msgid "GSC anchor suggestions"
+msgstr ""
+
+#: src/app/dashboard/components/gsc-integration-banner.jsx:35
+msgid "Anchors backed by real search data"
+msgstr ""
+
+#: src/app/dashboard/components/gsc-integration-banner.jsx:48
+msgid "Connect Google Search Console"
+msgstr ""
+
+#: src/app/dashboard/components/gsc-integration-banner.jsx:50
+msgid "Takes about two minutes and adds real search data to this dashboard."
+msgstr ""
+
+#: src/app/dashboard/components/gsc-integration-banner.jsx:56
+msgid "Connect GSC"
+msgstr ""
+
+#: src/app/dashboard/components/delta.jsx:17
+#: src/app/dashboard/components/cards/ranking-movement-card.jsx:13
+msgid "New"
+msgstr ""
+
+#: src/app/dashboard/components/delta.jsx:26
+msgid "No change"
+msgstr ""
+
+#: src/app/dashboard/components/delta.jsx:36
+msgid "Up"
+msgstr ""
+
+#: src/app/dashboard/components/delta.jsx:36
+msgid "Down"
+msgstr ""
+
+#: src/app/dashboard/components/csv-button.jsx:11
+#: src/app/dashboard/components/csv-button.jsx:15
+msgid "Export CSV"
+msgstr ""
+
+#: src/app/components/includes/SyncStatusCard.jsx:16
+msgid "just now"
+msgstr ""
+
+#: src/app/components/includes/SyncStatusCard.jsx:19
+msgid "%d min ago"
+msgstr ""
+
+#: src/app/components/includes/SyncStatusCard.jsx:22
+msgid "%d h ago"
+msgstr ""
+
+#: src/app/components/includes/SyncStatusCard.jsx:25
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/components/includes/SyncStatusCard.jsx:65
+#: src/app/components/includes/SyncPosts.jsx:370
+msgid "%d URLs"
+msgstr ""
+
+#: src/app/components/includes/SyncStatusCard.jsx:66
+msgid "%1$d posts, %2$d pages"
+msgstr ""
+
+#: src/app/components/includes/SyncStatusCard.jsx:73
+msgid "Not connected"
+msgstr ""
+
+#: src/app/components/includes/SyncStatusCard.jsx:76
+msgid "Connect now"
+msgstr ""
+
+#: src/app/components/includes/SyncStatusCard.jsx:80
+msgid "Connect your site to LinkBoss to start syncing."
+msgstr ""
+
+#: src/app/components/includes/SyncStatusCard.jsx:92
+msgid "Ready to sync"
+msgstr ""
+
+#: src/app/components/includes/SyncStatusCard.jsx:93
+msgid "%1$d of %2$d items are in LinkBoss. Click Sync now below to send the rest."
+msgstr ""
+
+#: src/app/components/includes/SyncStatusCard.jsx:99
+msgid "Synced"
+msgstr ""
+
+#: src/app/components/includes/SyncStatusCard.jsx:101
+msgid "%d excluded from sync"
+msgid_plural "%d excluded from sync"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/components/includes/SyncStatusCard.jsx:102
+msgid "last sync %s"
+msgstr ""
+
+#: src/app/components/includes/SyncStatusCard.jsx:103
+msgid "%d update waiting, sent automatically in the background"
+msgid_plural "%d updates waiting, sent automatically in the background"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/components/includes/SyncSettings.jsx:22
+msgid "1 Content (debug)"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:23
+msgid "5 Contents (default)"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:24
+msgid "10 Contents"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:25
+msgid "20 Contents"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:26
+msgid "30 Contents"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:229
+#: src/app/components/includes/SyncSettings.jsx:264
+msgid "Please enter at least one URL."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:240
+msgid "The following URLs are invalid:"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:278
+#: src/app/components/includes/SyncSettings.jsx:335
+msgid "Removing URLs..."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:280
+msgid "Processing batch 1 of"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:281
+msgid "0 of"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:281
+#: src/app/components/includes/SyncSettings.jsx:338
+msgid "URLs processed"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:337
+msgid "Processing batch"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:337
+#: src/app/components/includes/SyncSettings.jsx:338
+msgid "of"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:350
+msgid "No valid post IDs could be found for the provided URLs."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:395
+msgid "Success!"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:404
+msgid "Unexpected response from server."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:412
+msgid "An error occurred while removing URLs."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:435
+msgid "Restore selected URLs?"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:437
+msgid "Restore URLs?"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:438
+msgid "Restore this URL?"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:441
+msgid "This URL will be removed from the excluded list and re-queued for syncing."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:446
+msgid "Yes, restore"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:457
+msgid "Restoring URLs..."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:483
+msgid "No matches"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:484
+msgid "None of the selected URLs were in the excluded list."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:519
+msgid "URLs Restored!"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:523
+msgid "Go to Sync"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:524
+msgid "OK"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:525
+#: src/app/components/includes/SyncPosts.jsx:424
+msgid "Stay Here"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:549
+msgid "An error occurred while restoring URLs."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:636
+msgid "Save settings?"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:637
+msgid ""
+"Content that no longer matches these settings stays in LinkBoss. To take it "
+"out, use the \"Remove Synced Contents by URLs\" tab."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:642
+#: src/app/components/includes/SyncSettings.jsx:1233
+msgid "Save"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:654
+#: src/app/components/includes/SyncSettings.jsx:1233
+msgid "Saving..."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:692
+msgid "Settings saved"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:693
+msgid ""
+"Your content is ready to sync again. Click \"Sync now\" to send it as an "
+"update, or use Full resync if LinkBoss should also drop what no longer "
+"matches."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:695
+msgid "Got it"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:701
+msgid "Could not save the settings"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:702
+msgid "Please try again."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:762
+msgid "Sync Speed Saved"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:801
+msgid "ACF Support Enabled & Sync Reset"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:802
+msgid ""
+"ACF support has been enabled and sync has been reset to ensure all content "
+"is processed with the new setting."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:808
+msgid "ACF Support Disabled & Sync Reset"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:809
+msgid ""
+"ACF support has been disabled and sync has been reset to ensure all content "
+"is processed with the new setting."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:822
+#: src/app/components/includes/SyncSettings.jsx:879
+msgid "There was an error updating the settings."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:858
+msgid "Category Archive Sync Enabled & Sync Reset"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:859
+msgid ""
+"Category archive sync has been enabled and sync has been reset to ensure "
+"all content is processed with the new setting."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:865
+msgid "Category Archive Sync Disabled & Sync Reset"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:866
+msgid ""
+"Category archive sync has been disabled and sync has been reset to ensure "
+"all content is processed with the new setting."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:888
+msgid "Are you sure?"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:889
+msgid "You won't be able to revert this!"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:894
+msgid "Yes, reset it!"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:914
+msgid "Sync Reset Success."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:944
+msgid "Sync by Post Types"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:945
+msgid "Sync by URLs"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:946
+msgid "Remove Synced Contents by URLs"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:953
+msgid "Query Builder for Syncing"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:954
+msgid ""
+"You can sync specific articles by filtering them by categories, post types, "
+"or by providing specific URLs."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:987
+msgid "Step 1:"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:988
+msgid "Add the content you want to sync. Posts and Pages stay selected."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:999
+msgid "Step 2:"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1000
+msgid "Click \"Save\" below, then sync from the Sync tab."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1005
+msgid "Almost done:"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1006
+msgid "click \"Save\" below, then sync from the Sync tab to send them to LinkBoss."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1014
+msgid "Select Post Types"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1027
+msgid "Select Categories"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1045
+msgid "Enter URLs to Sync"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1048
+msgid ""
+"Enter one URL per line. These URLs will be synced regardless of their post "
+"type."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1057
+#: src/app/components/includes/SyncSettings.jsx:1084
+msgid ""
+"https://example.com/page1\\n"
+"https://example.com/page2"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1072
+msgid "Add URLs to remove"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1075
+msgid "One per line. Removed URLs stop syncing until restored below."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1101
+msgid "Removing..."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1101
+msgid "Remove from sync"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1110
+msgid "Excluded from sync"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1118
+msgid "selected"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1127
+msgid "Restoring..."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1127
+msgid "Restore selected"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1133
+msgid ""
+"Removed URLs are excluded from all future syncs (including Sync now, Reset "
+"& Full Sync and Full resync). Click the Restore button on any row to "
+"re-include it, or tick multiple rows to restore in bulk."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1142
+msgid "Filter excluded URLs"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1172
+msgid "Select all"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1174
+msgid "matching"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1184
+msgid "No excluded URLs match your filter."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1185
+msgid "No URLs are excluded from sync."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1196
+msgid "Select"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1213
+msgid "Restore"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1237
+msgid "You have unsaved changes ? click \"Save\" to apply them."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1247
+msgid "ACF Custom Fields Support (Beta)"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1248
+msgid ""
+"Advanced Custom Fields integration allows LinkBoss to process and update "
+"content stored in ACF fields."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1249
+msgid ""
+"Enable this option to sync and update Advanced Custom Fields (ACF) content "
+"for Gutenberg, Classic, and Elementor."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1254
+#: src/app/components/includes/SyncSettings.jsx:1270
+msgid "Enabled"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1254
+#: src/app/components/includes/SyncSettings.jsx:1270
+msgid "Disabled"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1257
+#: src/app/components/includes/SyncSettings.jsx:1273
+msgid "Note: After enabling it, please do a reset and force sync."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1263
+msgid "Category Archive Sync"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1264
+msgid ""
+"Syncs category descriptions for both WordPress categories and WooCommerce "
+"product categories."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1265
+msgid ""
+"Enable this option to sync category archives (descriptions) for WordPress "
+"categories and WooCommerce product categories."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1279
+msgid "Sync Speed"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1280
+msgid ""
+"Adjust this setting based on your server capabilities. Lower values are "
+"safer for shared hosting environments."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1281
+msgid ""
+"Configure the sync speed for syncing posts or contents with LinkBoss App. "
+"Sometimes you may need to slow down the sync speed to avoid server load."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1292
+msgid "Save Sync Speed"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1298
+#: src/app/components/includes/SyncSettings.jsx:1304
+msgid "Reset Sync"
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1299
+msgid ""
+"Use this option when you need to completely restart the sync process, such "
+"as after changing important settings."
+msgstr ""
+
+#: src/app/components/includes/SyncSettings.jsx:1300
+msgid "This will remove all the queue posts and start syncing from the beginning."
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:79
+msgid "Preparing... %1$s of %2$s items ready."
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:80
+msgid "Preparing... %s items ready."
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:129
+msgid "Reset & Full Sync could not start"
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:130
+msgid "Full resync could not start"
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:131
+msgid "Resetting the sync data failed. Please try again."
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:278
+msgid "Please connect your WordPress site with LinkBoss first."
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:281
+msgid "Connect Now"
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:366
+msgid "Your content has been synced to LinkBoss. Ready to build internal links?"
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:371
+msgid "%1$d posts and %2$d pages"
+msgstr ""
+
+# %s: synced counts, e.g. "12 posts and 3 pages"
+#: src/app/components/includes/SyncPosts.jsx:375
+msgid "%s synced to LinkBoss."
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:379
+msgid ""
+"%s synced to LinkBoss. You can check the same counts in the app under Tools "
+"? Report ? Site Report."
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:414
+msgid "Full resync completed!"
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:415
+msgid "Reset & Full Sync completed!"
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:416
+msgid "Sync Completed Successfully!"
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:418
+msgid ""
+"Anything no longer on your site is being removed from LinkBoss; your link "
+"history is kept."
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:493
+msgid "Full resync?"
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:494
+msgid ""
+"This re-sends all your content and removes from LinkBoss anything that is "
+"no longer on your site. Your link history is kept. It can take a few "
+"minutes."
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:497
+msgid "Start full resync"
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:515
+msgid "Reset & Full Sync?"
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:516
+msgid ""
+"This resets the sync data, prepares all contents and syncs them to LinkBoss "
+"again as an update. Nothing is removed from LinkBoss. It can take a few "
+"minutes."
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:519
+msgid "Yes, Reset & Sync"
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:623
+msgid "Resetting the sync data"
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:628
+msgid "Counting your posts & pages"
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:633
+msgid "Preparing your content"
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:635
+msgid "%1$s of %2$s"
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:641
+msgid "Sending to LinkBoss"
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:659
+msgid ""
+"Connected to LinkBoss! Getting your first sync ready ? this takes a moment "
+"on larger sites."
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:660
+msgid "Connected to LinkBoss! Your first sync has started."
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:669
+msgid "Start sync now"
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:673
+msgid "The sync didn't start on its own."
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:707
+msgid ""
+"Still working ? large sites can take a few minutes. Keep this tab open, no "
+"need to click anything."
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:712
+msgid ""
+"Syncing your posts & pages to LinkBoss. This can take a few minutes ? keep "
+"this tab open until it finishes."
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:717
+msgid "All your content is synced. Click Sync now any time to send new changes."
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:718
+msgid ""
+"Click Sync now to send your content to LinkBoss. This can take a few "
+"minutes."
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:725
+msgid "Sync now"
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:731
+msgid "Resyncing..."
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:731
+msgid "Full resync"
+msgstr ""
+
+#: src/app/components/includes/SyncPosts.jsx:738
+msgid ""
+"Full resync re-sends everything and removes what is no longer on your site. "
+"Your link history is kept."
+msgstr ""
+
+#: src/app/components/includes/Socket.jsx:153
+msgid "Live updates: on"
+msgstr ""
+
+#: src/app/components/includes/Socket.jsx:154
+msgid "Live updates: off (reconnecting)"
+msgstr ""
+
+#: src/app/components/includes/SetupWizard.jsx:39
+#: src/app/components/includes/SetupWizard.jsx:83
+#: src/app/dashboard/components/cards/cannibalization-detail-panel.jsx:143
+msgid "Next"
+msgstr ""
+
+#: src/app/components/includes/SetupWizard.jsx:75
+#: src/app/components/includes/SetupWizard.jsx:160
+#: src/app/dashboard/components/cards/cannibalization-detail-panel.jsx:136
+msgid "Previous"
+msgstr ""
+
+#: src/app/components/includes/SetupWizard.jsx:111
+msgid "Setup Completed!"
+msgstr ""
+
+#: src/app/components/includes/SetupWizard.jsx:115
+msgid "Great! Your LinkBoss plugin is now configured and ready to use."
+msgstr ""
+
+#: src/app/components/includes/SetupWizard.jsx:120
+msgid "Here's what you can do next:"
+msgstr ""
+
+#: src/app/components/includes/SetupWizard.jsx:125
+msgid "View Your Dashboard"
+msgstr ""
+
+#: src/app/components/includes/SetupWizard.jsx:130
+msgid "More"
+msgstr ""
+
+#: src/app/components/includes/SetupWizard.jsx:138
+msgid "Watch Full Demo"
+msgstr ""
+
+#: src/app/components/includes/SetupWizard.jsx:172
+msgid "Done"
+msgstr ""
+
+#: src/app/components/includes/PrepareReports.jsx:12
 msgid "On Queue"
 msgstr ""
 
-#: src/app/components/includes/PrepareReports.jsx:24
+#: src/app/components/includes/PrepareReports.jsx:13
 msgid "Queue Remaining"
 msgstr ""
 
-#: src/app/components/includes/PrepareReports.jsx:25
+#: src/app/components/includes/PrepareReports.jsx:14
 msgid "Sync Remaining"
 msgstr ""
 
-#: src/app/components/includes/PrepareReports.jsx:26
+#: src/app/components/includes/PrepareReports.jsx:15
 msgid "Sync Done"
 msgstr ""
 
-#: src/app/components/includes/PrepareReports.jsx:27
-msgid "Total Categories"
-msgstr ""
-
-#: src/app/components/includes/PrepareReports.jsx:28
+#: src/app/components/includes/PrepareReports.jsx:16
 msgid "Content Size"
 msgstr ""
 
-#: src/app/components/includes/Prepare.jsx:132
-msgid "Prepare Site Data for Syncing"
+#: src/app/components/includes/PrepareReports.jsx:20
+msgid "URLs"
 msgstr ""
 
-#: src/app/components/includes/Prepare.jsx:135
+#: src/app/components/includes/PrepareReports.jsx:23
+#: src/app/dashboard/components/cards/category-distribution-card.jsx:39
+#: src/app/dashboard/components/cards/category-distribution-card.jsx:102
+msgid "Posts"
+msgstr ""
+
+#: src/app/components/includes/PrepareReports.jsx:25
+msgid "Total Categories"
+msgstr ""
+
+#: src/app/components/includes/Prepare.jsx:185
+msgid "Content to sync"
+msgstr ""
+
+#: src/app/components/includes/Prepare.jsx:188
 msgid ""
-"This will sync your site with LinkBoss app. One-time setup lets you manage "
-"interlinking from app.linkboss.io"
+"What LinkBoss syncs from this site. Sync now prepares new content on its "
+"own."
 msgstr ""
 
-#: src/app/components/includes/Prepare.jsx:156
-msgid "Advanced Sync Settings"
+#: src/app/components/includes/ExtraPostTypesHint.jsx:25
+msgid "%1$s and %2$d more"
+msgid_plural "%1$s and %2$d more"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/components/includes/ExtraPostTypesHint.jsx:28
+msgid "%1$s and %2$s"
 msgstr ""
 
-#: src/app/components/includes/Prepare.jsx:170
-msgid "Prepare Posts"
+#: src/app/components/includes/ExtraPostTypesHint.jsx:101
+msgid "More content found"
 msgstr ""
 
-#: src/app/components/includes/FAQs.jsx:59
-msgid "Frequently Asked Questions"
+#: src/app/components/includes/ExtraPostTypesHint.jsx:105
+msgid ""
+"We synced your posts and pages. This site also has %s. Want them in "
+"LinkBoss too?"
+msgstr ""
+
+#: src/app/components/includes/ExtraPostTypesHint.jsx:109
+#: src/app/components/includes/ExtraPostTypesHint.jsx:123
+msgid "Choose post types"
+msgstr ""
+
+#: src/app/components/includes/ExtraPostTypesHint.jsx:126
+msgid "Not now"
+msgstr ""
+
+#: src/app/components/includes/ExtraPostTypesHint.jsx:131
+msgid ""
+"LinkBoss syncs posts and pages. This site also has %s ? add them to the "
+"sync?"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:31
+msgid "Too few"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:34
+msgid "Healthy"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:37
+msgid "Strong"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:39
+msgid "Excessive"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:48
+msgid "of pages"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:53
+#: src/app/dashboard/components/sections/link-fixes-tab.jsx:15
+msgid "Orphan pages"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:54
+msgid "No other page links to them"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:61
+#: src/app/dashboard/components/sections/link-fixes-tab.jsx:34
+msgid "Dead ends"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:62
+msgid "Don't link to any other page"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:69
+#: src/app/dashboard/components/cards/insecure-http-links-card.jsx:32
+msgid "HTTP links"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:70
+msgid "Internal links still on http://"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:74
+msgid "of internal links"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:80
+#: src/app/dashboard/components/cards/cannibalization-list-card.jsx:38
+msgid "Anchor cannibalization"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:81
+msgid "One anchor text pointing at several pages"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:96
+msgid "Needs attention"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:97
+msgid "Issues LinkBoss can fix for you."
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:104
+msgid "Nothing to fix"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:106
+msgid "No orphans, dead ends, HTTP links or cannibalized anchors right now."
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:128
+msgid "Site structure"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:129
+msgid "How links are spread across the site."
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:134
+msgid "Avg links per page"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:137
+msgid "Healthy range is 3?15"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:138
+msgid ""
+"The average number of internal links on each page. A healthy range helps "
+"visitors navigate and search engines crawl the site."
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:147
+#: src/app/dashboard/components/cards/duplication-list-card.jsx:32
+msgid "Link duplication"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:151
+msgid "Review"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:151
+#: src/app/dashboard/components/sections/overview-tab.jsx:204
+msgid "Clean"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:153
+msgid "Pages linking the same URL more than once"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:154
+msgid ""
+"Repeated links to the same destination on one page. Navigation and CTAs are "
+"fine; repeating the same anchor dilutes link value."
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:164
+msgid "Outbound domains"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:166
+msgid "Unique external sites linked to"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:167
+msgid "The number of unique external websites this site links to."
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:192
+msgid "Search signals"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:193
+msgid "From Google Search Console."
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:203
+msgid "Competing"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:206
+msgid "Queries where several pages compete"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:207
+msgid ""
+"Several pages ranking for the same query split ranking potential instead of "
+"working together."
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:222
+msgid "Losing clicks"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:223
+msgid "Stable"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:225
+#: src/app/dashboard/components/cards/downtrending-pages-card.jsx:34
+msgid "Fewer clicks than the previous week"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:226
+msgid ""
+"Pages whose clicks dropped compared to the previous week. Add internal "
+"links to help them recover."
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:236
+msgid "Tracked keywords"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:238
+msgid "Open rank tracking"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:239
+msgid "Keywords monitored for ranking performance."
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:272
+msgid "Unavailable"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:276
+msgid "View"
+msgstr ""
+
+# %s: issue name, e.g. "orphan pages"
+#: src/app/dashboard/components/sections/overview-tab.jsx:281
+msgid "Fix all %s in one click"
+msgstr ""
+
+#: src/app/dashboard/components/sections/overview-tab.jsx:287
+msgid "Clear"
+msgstr ""
+
+#: src/app/dashboard/components/sections/link-fixes-tab.jsx:16
+msgid "Pages no other page links to"
+msgstr ""
+
+#: src/app/dashboard/components/sections/link-fixes-tab.jsx:17
+msgid ""
+"Orphan pages are hard for visitors and search engines to find. Fix one at a "
+"time, or let 1-Click Fix find a linking page for every orphan."
+msgstr ""
+
+#: src/app/dashboard/components/sections/link-fixes-tab.jsx:21
+msgid "Every page has at least one inbound link"
+msgstr ""
+
+#: src/app/dashboard/components/sections/link-fixes-tab.jsx:23
+msgid "Find donor articles for all orphan pages with one click"
+msgstr ""
+
+#: src/app/dashboard/components/sections/link-fixes-tab.jsx:35
+msgid "Pages that don't link to any other page"
+msgstr ""
+
+#: src/app/dashboard/components/sections/link-fixes-tab.jsx:36
+msgid ""
+"Visitors who reach a dead end have nowhere to go next. Fix one at a time, "
+"or let 1-Click Fix add a relevant outbound link to each."
+msgstr ""
+
+#: src/app/dashboard/components/sections/link-fixes-tab.jsx:40
+msgid "Every page links onward"
+msgstr ""
+
+#: src/app/dashboard/components/sections/link-fixes-tab.jsx:42
+msgid "Find target articles for all dead-end pages with one click"
+msgstr ""
+
+#: src/app/dashboard/components/charts/search-trend-chart.jsx:23
+#: src/app/dashboard/components/cards/top-performers-card.jsx:39
+#: src/app/dashboard/components/cards/new-discoveries-card.jsx:26
+msgid "Clicks"
+msgstr ""
+
+#: src/app/dashboard/components/charts/search-trend-chart.jsx:24
+msgid "Impressions"
+msgstr ""
+
+#: src/app/dashboard/components/charts/search-trend-chart.jsx:25
+msgid "Avg. CTR"
+msgstr ""
+
+# %d: number of days
+#: src/app/dashboard/components/charts/search-trend-chart.jsx:46
+msgid "Daily totals from Google Search Console, last %d days"
+msgstr ""
+
+#: src/app/dashboard/components/charts/search-trend-chart.jsx:51
+msgid "No search data yet"
+msgstr ""
+
+#: src/app/dashboard/components/charts/search-trend-chart.jsx:52
+msgid "Sync with GSC to pull the latest numbers."
+msgstr ""
+
+#: src/app/dashboard/components/charts/search-trend-chart.jsx:56
+msgid "Chart metric"
+msgstr ""
+
+#: src/app/dashboard/components/cards/visibility-gap-list-card.jsx:14
+msgid "Visibility gaps"
+msgstr ""
+
+#: src/app/dashboard/components/cards/visibility-gap-list-card.jsx:15
+msgid "High impressions, but few internal links"
+msgstr ""
+
+#: src/app/dashboard/components/cards/visibility-gap-list-card.jsx:16
+msgid ""
+"Google already shows these pages. More internal links can turn that "
+"visibility into clicks. Score ranks the opportunity."
+msgstr ""
+
+#: src/app/dashboard/components/cards/visibility-gap-list-card.jsx:23
+msgid "Visible pages are well linked"
+msgstr ""
+
+#: src/app/dashboard/components/cards/visibility-gap-list-card.jsx:48
+msgid "Score %s"
+msgstr ""
+
+#: src/app/dashboard/components/cards/visibility-gap-list-card.jsx:55
+msgid "%s impressions"
+msgstr ""
+
+# %s: number of internal links
+#: src/app/dashboard/components/cards/visibility-gap-list-card.jsx:60
+msgid "%s internal link"
+msgid_plural "%s internal links"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/dashboard/components/cards/top-performers-card.jsx:30
+msgid "No data for this period."
+msgstr ""
+
+#: src/app/dashboard/components/cards/top-performers-card.jsx:40
+#: src/app/dashboard/components/cards/new-discoveries-card.jsx:25
+msgid "Impr."
+msgstr ""
+
+#: src/app/dashboard/components/cards/top-performers-card.jsx:41
+msgid "CTR"
+msgstr ""
+
+#: src/app/dashboard/components/cards/top-performers-card.jsx:42
+msgid "Pos."
+msgstr ""
+
+#: src/app/dashboard/components/cards/top-performers-card.jsx:84
+msgid "Top performers"
+msgstr ""
+
+# %d: number of days
+#: src/app/dashboard/components/cards/top-performers-card.jsx:86
+msgid "Ranked by clicks, last %d days"
+msgstr ""
+
+#: src/app/dashboard/components/cards/top-performers-card.jsx:87
+msgid ""
+"Clicks, impressions, click-through rate and average position from Google "
+"Search Console."
+msgstr ""
+
+#: src/app/dashboard/components/cards/top-performers-card.jsx:96
+#: src/app/dashboard/components/cards/new-discoveries-card.jsx:67
+msgid "Keywords"
+msgstr ""
+
+#: src/app/dashboard/components/cards/top-performers-card.jsx:105
+#: src/app/dashboard/components/cards/ranking-movement-card.jsx:49
+#: src/app/dashboard/components/cards/new-discoveries-card.jsx:79
+msgid "Keyword"
+msgstr ""
+
+#: src/app/dashboard/components/cards/top-performers-card.jsx:109
+#: src/app/dashboard/components/cards/new-discoveries-card.jsx:90
+msgid "Page"
+msgstr ""
+
+#: src/app/dashboard/components/cards/smart-suggestion-list-card.jsx:32
+msgid "Smart anchor suggestions"
+msgstr ""
+
+#: src/app/dashboard/components/cards/smart-suggestion-list-card.jsx:33
+msgid "Search queries a page ranks for but no anchor uses yet"
+msgstr ""
+
+#: src/app/dashboard/components/cards/smart-suggestion-list-card.jsx:34
+msgid ""
+"Linking to these pages with the queries people actually search strengthens "
+"their relevance."
+msgstr ""
+
+#: src/app/dashboard/components/cards/smart-suggestion-list-card.jsx:41
+msgid "No new anchor ideas right now"
+msgstr ""
+
+#: src/app/dashboard/components/cards/smart-suggestion-list-card.jsx:73
+msgid "Suggested anchors"
+msgstr ""
+
+#: src/app/dashboard/components/cards/smart-suggestion-list-card.jsx:87
+msgid "Show less"
+msgstr ""
+
+# %d: number of hidden anchors
+#: src/app/dashboard/components/cards/smart-suggestion-list-card.jsx:89
+msgid "+%d more"
+msgstr ""
+
+# 1: number shown, 2: total number of queries
+#: src/app/dashboard/components/cards/search-cannibalization-list-card.jsx:17
+msgid "Top %1$d of %2$s queries by clicks affected"
+msgstr ""
+
+#: src/app/dashboard/components/cards/search-cannibalization-list-card.jsx:21
+msgid "Queries where several of your pages compete"
+msgstr ""
+
+#: src/app/dashboard/components/cards/search-cannibalization-list-card.jsx:23
+msgid ""
+"Several pages ranking for one query split its ranking potential. Pick one "
+"page to own the query and link the others to it."
+msgstr ""
+
+#: src/app/dashboard/components/cards/search-cannibalization-list-card.jsx:30
+msgid "Each query has a single ranking page"
+msgstr ""
+
+#: src/app/dashboard/components/cards/search-cannibalization-list-card.jsx:35
+msgid "View all"
+msgstr ""
+
+#: src/app/dashboard/components/cards/search-cannibalization-list-card.jsx:61
+msgid "%d pages"
+msgstr ""
+
+#: src/app/dashboard/components/cards/search-cannibalization-list-card.jsx:65
+msgid "%s clicks"
+msgstr ""
+
+#: src/app/dashboard/components/cards/ranking-movement-card.jsx:11
+msgid "Improved"
+msgstr ""
+
+#: src/app/dashboard/components/cards/ranking-movement-card.jsx:12
+msgid "Declined"
+msgstr ""
+
+#: src/app/dashboard/components/cards/ranking-movement-card.jsx:14
+msgid "Unchanged"
+msgstr ""
+
+# %d: number of days
+#: src/app/dashboard/components/cards/ranking-movement-card.jsx:26
+msgid "Average position change per keyword, last %d days"
+msgstr ""
+
+#: src/app/dashboard/components/cards/ranking-movement-card.jsx:27
+msgid "Positive numbers mean the keyword moved up (closer to position 1)."
+msgstr ""
+
+#: src/app/dashboard/components/cards/ranking-movement-card.jsx:31
+msgid "No ranking changes to report"
+msgstr ""
+
+#: src/app/dashboard/components/cards/ranking-movement-card.jsx:50
+msgid "Position"
+msgstr ""
+
+#: src/app/dashboard/components/cards/ranking-movement-card.jsx:51
+msgid "Change"
+msgstr ""
+
+#: src/app/dashboard/components/cards/outbound-domains-card.jsx:30
+msgid "External domains"
+msgstr ""
+
+#: src/app/dashboard/components/cards/outbound-domains-card.jsx:31
+msgid "Sites this site links out to, ranked by number of links"
+msgstr ""
+
+#: src/app/dashboard/components/cards/outbound-domains-card.jsx:32
+msgid ""
+"Linking out to many different domains can dilute authority. Review domains "
+"you link to often and make sure they still deserve it."
+msgstr ""
+
+#: src/app/dashboard/components/cards/outbound-domains-card.jsx:39
+msgid "No external links found"
+msgstr ""
+
+#: src/app/dashboard/components/cards/outbound-domains-card.jsx:46
+#: src/app/dashboard/components/cards/outbound-domains-card.jsx:47
+msgid "Search domains"
+msgstr ""
+
+#: src/app/dashboard/components/cards/outbound-domains-card.jsx:54
+msgid "Domain"
+msgstr ""
+
+#: src/app/dashboard/components/cards/outbound-domains-card.jsx:55
+msgid "Links"
+msgstr ""
+
+#: src/app/dashboard/components/cards/outbound-domains-card.jsx:60
+msgid "No domains match ?%s?."
+msgstr ""
+
+# %s: number of links
+#: src/app/dashboard/components/cards/outbound-domains-card.jsx:85
+msgid "%s link"
+msgid_plural "%s links"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/dashboard/components/cards/new-discoveries-card.jsx:15
+msgid "Nothing new this period."
+msgstr ""
+
+#: src/app/dashboard/components/cards/new-discoveries-card.jsx:55
+msgid "Newly discovered"
+msgstr ""
+
+# %d: number of days
+#: src/app/dashboard/components/cards/new-discoveries-card.jsx:57
+msgid "Started earning impressions in the last %d days"
+msgstr ""
+
+#: src/app/dashboard/components/cards/new-discoveries-card.jsx:58
+msgid ""
+"Keywords and pages that appeared in Google Search Console for the first "
+"time this period."
+msgstr ""
+
+#: src/app/dashboard/components/cards/insecure-http-links-card.jsx:33
+msgid "Internal links using http:// instead of https://"
+msgstr ""
+
+#: src/app/dashboard/components/cards/insecure-http-links-card.jsx:34
+msgid ""
+"Insecure links can trigger browser warnings and weaken trust signals. "
+"Fixing rewrites the link to HTTPS in place."
+msgstr ""
+
+#: src/app/dashboard/components/cards/insecure-http-links-card.jsx:41
+msgid "Every internal link uses HTTPS"
+msgstr ""
+
+#: src/app/dashboard/components/cards/insecure-http-links-card.jsx:48
+msgid "Rewrite all http:// links to https:// with one click"
+msgstr ""
+
+#: src/app/dashboard/components/cards/insecure-http-links-card.jsx:62
+msgid "Untitled anchor"
+msgstr ""
+
+#: src/app/dashboard/components/cards/insecure-http-links-card.jsx:78
+msgid "On"
+msgstr ""
+
+#: src/app/dashboard/components/cards/duplication-list-card.jsx:33
+msgid "Pages that link to the same destination more than once"
+msgstr ""
+
+#: src/app/dashboard/components/cards/duplication-list-card.jsx:34
+msgid ""
+"Repeated CTAs, menus and footers are normal. Repeating the same anchor for "
+"the same link in body content dilutes its value."
+msgstr ""
+
+#: src/app/dashboard/components/cards/duplication-list-card.jsx:41
+msgid "No duplicate links in page content"
+msgstr ""
+
+#: src/app/dashboard/components/cards/duplication-list-card.jsx:68
+msgid "× same link"
+msgstr ""
+
+#: src/app/dashboard/components/cards/downtrending-pages-card.jsx:35
+msgid ""
+"Adding internal links from strong pages is a quick way to help these "
+"recover."
+msgstr ""
+
+#: src/app/dashboard/components/cards/downtrending-pages-card.jsx:39
+msgid "No pages lost clicks week over week"
+msgstr ""
+
+#: src/app/dashboard/components/cards/downtrending-pages-card.jsx:45
+msgid "Previous week"
+msgstr ""
+
+#: src/app/dashboard/components/cards/downtrending-pages-card.jsx:49
+msgid "This week"
+msgstr ""
+
+#: src/app/dashboard/components/cards/downtrending-pages-card.jsx:98
+msgid "clicks"
+msgstr ""
+
+# %s: number of posts
+#: src/app/dashboard/components/cards/category-distribution-card.jsx:15
+msgid "%s post"
+msgid_plural "%s posts"
+msgstr[0] ""
+msgstr[1] ""
+
+# %s: number of empty categories
+#: src/app/dashboard/components/cards/category-distribution-card.jsx:35
+msgid "%s empty category"
+msgid_plural "%s empty categories"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/app/dashboard/components/cards/category-distribution-card.jsx:41
+msgid "A post can sit in several categories"
+msgstr ""
+
+#: src/app/dashboard/components/cards/category-distribution-card.jsx:45
+msgid "Largest category"
+msgstr ""
+
+# 1: number of posts, 2: share of all posts
+#: src/app/dashboard/components/cards/category-distribution-card.jsx:52
+msgid "%1$s · %2$s of posts"
+msgstr ""
+
+#: src/app/dashboard/components/cards/category-distribution-card.jsx:63
+msgid "Category distribution"
+msgstr ""
+
+#: src/app/dashboard/components/cards/category-distribution-card.jsx:64
+msgid "How posts spread across categories, largest first"
+msgstr ""
+
+#: src/app/dashboard/components/cards/category-distribution-card.jsx:65
+msgid ""
+"Balanced categories give every topic its own hub. One oversized category, "
+"or many near-empty ones, usually means the taxonomy needs a cleanup."
+msgstr ""
+
+#: src/app/dashboard/components/cards/category-distribution-card.jsx:74
+msgid "No categories found"
+msgstr ""
+
+#: src/app/dashboard/components/cards/category-distribution-card.jsx:75
+msgid "Categories appear once posts are synced."
+msgstr ""
+
+#: src/app/dashboard/components/cards/category-distribution-card.jsx:101
+msgid "Posts relative to largest"
+msgstr ""
+
+#: src/app/dashboard/components/cards/category-distribution-card.jsx:103
+msgid "Share"
+msgstr ""
+
+# 1: number of posts, 2: share of all posts
+#: src/app/dashboard/components/cards/category-distribution-card.jsx:135
+msgid "%1$s · %2$s of all posts"
+msgstr ""
+
+#: src/app/dashboard/components/cards/cannibalization-list-card.jsx:39
+msgid "The same anchor text links to several different pages"
+msgstr ""
+
+#: src/app/dashboard/components/cards/cannibalization-list-card.jsx:40
+msgid ""
+"Search engines can't tell which page an anchor should rank. Open an anchor "
+"to see every instance."
+msgstr ""
+
+#: src/app/dashboard/components/cards/cannibalization-list-card.jsx:47
+msgid "Every anchor points to a single page"
+msgstr ""
+
+#: src/app/dashboard/components/cards/cannibalization-list-card.jsx:54
+msgid "Analyze every cannibalized anchor and propose fixes"
+msgstr ""
+
+#: src/app/dashboard/components/cards/cannibalization-list-card.jsx:66
+#: src/app/dashboard/components/cards/cannibalization-list-card.jsx:67
+msgid "Search anchors"
+msgstr ""
+
+# 1: number shown, 2: total number of anchors
+#: src/app/dashboard/components/cards/cannibalization-list-card.jsx:77
+msgid "Top %1$d of %2$s anchors by instances. Search to find others."
+msgstr ""
+
+#: src/app/dashboard/components/cards/cannibalization-list-card.jsx:88
+msgid "No anchors match ?%s?."
+msgstr ""
+
+#: src/app/dashboard/components/cards/cannibalization-list-card.jsx:112
+msgid "links"
+msgstr ""
+
+#: src/app/dashboard/components/cards/cannibalization-detail-panel.jsx:33
+msgid "Anchor Cannibalization"
+msgstr ""
+
+# 1: first instance number, 2: last instance number
+#: src/app/dashboard/components/cards/cannibalization-detail-panel.jsx:40
+msgid "%1$d?%2$d instances"
+msgstr ""
+
+#: src/app/dashboard/components/cards/cannibalization-detail-panel.jsx:44
+msgid "Loading?"
+msgstr ""
+
+#: src/app/dashboard/components/cards/cannibalization-detail-panel.jsx:67
+msgid "Failed to load instances."
+msgstr ""
+
+#: src/app/dashboard/components/cards/cannibalization-detail-panel.jsx:69
+msgid "Retry"
+msgstr ""
+
+#: src/app/dashboard/components/cards/cannibalization-detail-panel.jsx:75
+msgid "No instances found."
+msgstr ""
+
+#: src/app/dashboard/components/cards/cannibalization-detail-panel.jsx:84
+msgid "Source:"
+msgstr ""
+
+#: src/app/dashboard/components/cards/cannibalization-detail-panel.jsx:98
+msgid "Links to:"
+msgstr ""
+
+#: src/app/dashboard/components/cards/cannibalization-detail-panel.jsx:99
+msgid "Unknown page"
+msgstr ""
+
+#: src/app/dashboard/components/cards/cannibalization-detail-panel.jsx:115
+msgid "URL not available"
+msgstr ""
+
+#: src/app/dashboard/components/cards/cannibalization-detail-panel.jsx:140
+msgid "Page %d"
 msgstr ""

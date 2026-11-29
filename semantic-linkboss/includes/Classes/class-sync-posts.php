@@ -976,6 +976,17 @@ class Sync_Posts {
 	 *
 	 * @since 0.0.0
 	 */
+	/**
+	 * Sync diagnostics in wp-content/debug.log, only when WP_DEBUG_LOG is on
+	 *
+	 * @param string $message Message.
+	 */
+	public static function sync_log( $message ) {
+		if ( defined( 'WP_DEBUG_LOG' ) && WP_DEBUG_LOG ) {
+			error_log( '[LinkBoss sync] ' . $message ); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log
+		}
+	}
+
 	public static function send_group( $data, $batch, $category = false ) {
 		$api_url      = ! $category ? SEMANTIC_LB_POSTS_SYNC_URL : SEMANTIC_LB_OPTIONS_URL;
 		$access_token = Auth::get_access_token();
@@ -1022,6 +1033,17 @@ class Sync_Posts {
 		$res_msg = isset( $res_body->message ) ? $res_body->message : esc_html__( 'Something went wrong!', 'semantic-linkboss' );
 
 		$res_code = wp_remote_retrieve_response_code( $response );
+
+		self::sync_log(
+			sprintf(
+				'batch to %s: %d items, force=%s -> HTTP %s %s',
+				$category ? 'options' : 'sync',
+				is_array( $data ) ? count( $data ) : 0,
+				self::$force_data ? 'yes' : 'no',
+				is_wp_error( $response ) ? 'error: ' . $response->get_error_message() : $res_code,
+				$res_msg
+			)
+		);
 
 		if ( 401 === $res_code ) {
 			return Auth::get_tokens_by_auth_code();

@@ -119,6 +119,10 @@ final class Plugin {
 			'assets_url'   => SEMANTIC_LB_ASSETS_URL,
 			'logo'         => SEMANTIC_LB_ASSETS_URL . 'imgs/logo.png',
 			'root_url'     => SEMANTIC_LB_URL,
+			'app_root'     => esc_url( SEMANTIC_LB_APP_ROOT_URL ),
+			'project_id'   => get_option( 'linkboss_project_id', '' ),
+			'connected'    => (bool) get_option( 'linkboss_api_key', false ) && ! get_option( 'linkboss_site_disconnected', false ),
+			'synced'       => (bool) get_option( 'linkboss_first_sync_done', false ),
 			'current_user' => array(
 				'domain'       => esc_url( get_site_url() ),
 				'display_name' => wp_get_current_user()->display_name,

@@ -444,6 +444,7 @@ class Connect {
 		delete_option( 'linkboss_api_key' );
 		delete_option( 'linkboss_access_token' );
 		delete_option( 'linkboss_site_disconnected' );
+		delete_option( 'linkboss_project_id' );
 
 		/**
 		 * Clear scheduled jobs
